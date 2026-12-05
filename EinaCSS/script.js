@@ -21,6 +21,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     setupPositionEditor();
     setupAnimationEditor();
     setupFlexSpacerExample();
+    if (typeof setupFundamentals === 'function') setupFundamentals();
+    if (typeof setupChallenges === 'function') setupChallenges();
     try {
         await setupExamplesEditor();
     } catch (error) {

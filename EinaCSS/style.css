@@ -793,3 +793,39 @@ button:disabled, input:disabled, select:disabled { opacity: .5; cursor: not-allo
 #examples .examples-fields, #forms .examples-fields, #interactivity .examples-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 #examples .examples-field, #forms .examples-field, #interactivity .examples-field { align-content: start; margin-bottom: 0; }
 @media (max-width: 620px) { #examples .examples-fields, #forms .examples-fields, #interactivity .examples-fields { grid-template-columns: minmax(0, 1fr); } }
+
+/* Code tools: docked code, short view, editable code and unset properties. */
+.lesson-side { position: sticky; top: 20px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.lesson-side > .preview-pane { position: static; }
+.code-docked { margin-top: 0; display: flex; flex-direction: column; max-height: max(190px, calc(100vh - var(--preview-height, 320px) - 56px)); }
+.code-docked .code-heading { padding: 8px 12px; flex-wrap: wrap; }
+.code-docked .code-content { overflow: auto; min-height: 0; }
+.code-docked pre { padding: 14px 16px; line-height: 1.7; }
+.code-tool { background: transparent; color: #d5e1f2; border-color: #3a4d68; min-height: 34px; padding: 6px 10px; }
+.code-tool:hover { background: #233754; border-color: #5d7699; }
+.code-tool[aria-pressed="true"] { background: #2b4a7d; color: #fff; border-color: #7ea5ff; }
+.code-heading .primary-button { min-height: 34px; padding: 6px 12px; }
+.code-note { margin: 0; padding: 9px 16px; border-top: 1px solid #2c3d55; color: #a1b0c5; font-size: 11px; line-height: 1.5; }
+.code-editor { grid-area: 1 / 1; width: 100%; min-height: 220px; padding: 14px 16px; border: 0; resize: vertical; background: #0c1626; color: #edf5ff; font: 13px/1.7 'Courier New', monospace; tab-size: 2; white-space: pre; overflow: auto; }
+.code-editor:focus-visible { outline: 2px solid #7ea5ff; outline-offset: -2px; }
+.code-editing .code-content > pre { display: none; }
+.code-issues { margin: 0; padding: 9px 16px 11px 16px; list-style: none; border-top: 1px solid #2c3d55; font-size: 12px; line-height: 1.6; max-height: 120px; overflow: auto; flex-shrink: 0; }
+.code-issue { color: #ffc9a8; }
+.code-issue::before { content: '⚠ '; }
+.code-issue-ok { color: #9be0b7; }
+.preview-pane.is-code-edited > :not(.edited-preview):not(.pane-label):not(.preview-heading) { display: none !important; }
+.edited-preview iframe { display: block; width: 100%; height: 220px; border: 1px solid #bfc6ce; background: #fff; }
+.edited-banner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 10px; padding: 8px 10px; border-radius: 8px; background: #fff5df; color: #6b4a12; font-size: 12px; line-height: 1.5; }
+.edited-banner p { margin: 0; flex: 1 1 200px; }
+.controls-paused { opacity: .45; }
+.code-hidden .code-panel { display: none; }
+/* «initial» writes no declaration, so the header shows the same thing as the code. */
+.property-row.is-initial .property-value { font-size: 0 !important; }
+.property-row.is-initial .property-value::after { content: 'initial; (no s’escriu)'; font-size: 12px; color: var(--muted); font-weight: 400; }
+@media (max-width: 620px) {
+    .lesson-side { display: contents; }
+    .lesson-side > .preview-pane { order: 1; }
+    .lesson-layout > .controls-pane { order: 2; }
+    .code-docked { order: 3; max-height: none; }
+}
+.property-row.is-default .property-value::after { content: ' ← valor per defecte, no cal escriure’l'; font-family: "Open Sans", Arial, sans-serif; color: var(--muted); font-weight: 400; }

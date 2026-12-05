@@ -1,0 +1,58 @@
+/* Styles for the fundamentals lessons (selectors, cascade, units, colors, variables). */
+.fund-stage { box-sizing: border-box; background: white; border: 1px solid var(--line); border-radius: 12px; padding: 16px; min-height: 120px; max-width: 100%; overflow-x: auto; }
+.fund-stage-scroll { overflow-x: auto; }
+.fund-source { box-sizing: border-box; max-width: 100%; margin: 12px 0 0; padding: 12px; overflow-x: auto; background: #f4f6f9; border: 1px solid var(--line); border-radius: 8px; font: 12px/1.5 'Courier New', monospace; color: var(--ink); white-space: pre; }
+.fund-count, .fund-spec, .fund-readout, .fund-caption { margin: 10px 0 0; font-size: 13px; font-weight: 600; color: var(--ink); }
+.fund-spec, .fund-caption { font-weight: 400; color: var(--muted); font-family: 'Courier New', monospace; font-size: 12px; }
+.fund-readout { font-family: 'Courier New', monospace; font-size: 16px; }
+.fund-explain { margin: 12px 0 0; padding: 10px 12px; font-size: 12px; line-height: 1.5; color: var(--ink); background: #f4f6f9; border-radius: 8px; overflow-wrap: anywhere; }
+.fund-error { margin: 8px 0 0; font-size: 12px; color: #c0394a; }
+.fund-notes { margin: 12px 0 0; padding-left: 18px; font-size: 12px; line-height: 1.6; color: var(--muted); }
+
+.fund-panel .fund-rules, .fund-panel .fund-inherit-row, .fund-panel > .fund-check { margin-top: 10px; }
+.fund-panel .preset-buttons button[aria-pressed="true"], .fund-panel .preset-buttons button[aria-pressed="true"]:hover { color: var(--accent); border-color: var(--accent); background: #eaf1ff; }
+
+.fund-field { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) 56px; align-items: center; gap: 8px; margin-top: 14px; font-size: 12px; }
+.fund-field:has(input:not([type="range"])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+.fund-field-wide { grid-template-columns: 1fr; margin-top: 16px; }
+.fund-field-label { color: var(--muted); overflow-wrap: anywhere; }
+.fund-field input[type="text"], .fund-field input[type="number"] { box-sizing: border-box; width: 100%; min-height: 36px; padding: 6px 10px; font: 13px 'Courier New', monospace; border: 1px solid var(--line); border-radius: 7px; }
+.fund-field input[type="color"] { width: 56px; height: 34px; padding: 2px; border: 1px solid var(--line); border-radius: 7px; background: white; }
+.fund-field input[type="range"] { width: 100%; min-width: 0; accent-color: var(--accent); }
+.fund-out { font: 12px 'Courier New', monospace; color: var(--ink); text-align: right; }
+
+.fund-check { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; font-size: 12px; }
+.fund-check input { margin: 0; width: 18px; height: 18px; accent-color: var(--accent); }
+.fund-check code { font: 12px 'Courier New', monospace; overflow-wrap: anywhere; }
+
+.fund-rules { display: grid; gap: 8px; }
+.fund-rule { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: white; }
+.fund-rule .fund-check { margin-top: 0; }
+.fund-rule-code { word-break: break-word; }
+.fund-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, .25); flex: none; }
+.fund-badge { justify-self: start; font: 11px 'Courier New', monospace; background: #eef2f7; border-radius: 5px; padding: 2px 6px; color: var(--ink); }
+.fund-status { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #15803d; }
+.fund-rule-lost .fund-rule-code { text-decoration: line-through; color: var(--muted); }
+.fund-rule-lost .fund-status { color: #b45309; }
+.fund-rule-off { background: #f8fafc; }
+.fund-rule-off .fund-rule-code { color: var(--muted); }
+.fund-rule-off .fund-status { color: var(--muted); }
+
+.fund-inherit-row { display: grid; gap: 2px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.fund-tag { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: #b45309; }
+.fund-tag-yes { color: #15803d; }
+
+.fund-checker { border-radius: 10px; overflow: hidden; padding: 0; background-color: #fff; background-image: linear-gradient(45deg, #d9dee5 25%, transparent 25%, transparent 75%, #d9dee5 75%), linear-gradient(45deg, #d9dee5 25%, transparent 25%, transparent 75%, #d9dee5 75%); background-size: 16px 16px; background-position: 0 0, 8px 8px; }
+.fund-swatch { box-sizing: border-box; min-height: 120px; display: flex; align-items: center; justify-content: center; padding: 16px; font: 700 22px sans-serif; text-align: center; }
+.fund-table { width: 100%; margin-top: 12px; border-collapse: collapse; font-size: 12px; }
+.fund-table caption { text-align: left; margin-bottom: 6px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-size: 11px; }
+.fund-table th, .fund-table td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; overflow-wrap: anywhere; }
+.fund-table th { color: var(--muted); width: 22%; }
+.fund-table td:nth-child(2) { font-family: 'Courier New', monospace; }
+.fund-table-active th, .fund-table-active td { font-weight: 700; background: #eaf1ff; color: var(--accent); }
+
+@media (max-width: 620px) {
+    .fund-field { grid-template-columns: minmax(0, 1fr) 48px; }
+    .fund-field .fund-field-label { grid-column: 1 / -1; }
+    .fund-field:has(input:not([type="range"])) { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,5 +1,10 @@
 /* Navigation and a consistent learning workspace around the existing examples. */
 const cssTopics = [
+    { id: 'selectors', title: 'Selectors', group: 'Fonaments', help: 'Tria un selector i observa quins elements de la pàgina pinta. Després escriu-ne un de propi.', keywords: 'selector etiqueta classe id identificador descendent fill germà pseudo-classe hover nth-child atribut universal' },
+    { id: 'cascade', title: 'Cascada i herència', group: 'Fonaments', help: 'Activa regles que competeixen pel mateix element i comprova quina guanya i per què.', keywords: 'cascada especificitat herència important inline ordre prioritat inherit conflicte' },
+    { id: 'units', title: 'Unitats', group: 'Fonaments', help: 'Compara unitats absolutes i relatives. Canvia el contenidor i la mida del text per veure de què depèn cada una.', keywords: 'unitats px percentatge em rem vw vh ch mida relativa absoluta' },
+    { id: 'colors', title: 'Colors', group: 'Fonaments', help: 'Escriu el mateix color amb un nom, en hexadecimal, amb rgb() o amb hsl(), i afegeix-hi transparència.', keywords: 'color colors hex hexadecimal rgb rgba hsl hsla transparència alfa nom contrast' },
+    { id: 'variables', title: 'Variables CSS', group: 'Fonaments', help: 'Defineix un valor una sola vegada i reutilitza’l amb var(). Canvia la variable i observa tots els elements que en depenen.', keywords: 'variables propietats personalitzades custom properties var root tema' },
     { id: 'display', title: 'Display', group: 'Distribució', help: 'Canvia com participa un element en la distribució de la pàgina.', keywords: 'block inline inline-block contents none mostrar ocultar' },
     { id: 'flexbox', title: 'Flexbox', group: 'Distribució', help: 'Comença canviant la direcció. Després explora l’alineació i el salt de línia.', keywords: 'centrar alinear flex-direction align-items justify-content flex-wrap align-content' },
     { id: 'grid', title: 'Grid', group: 'Distribució', help: 'Distribueix elements en files i columnes. Defineix les pistes, combina cel·les i prova dissenys adaptables.', keywords: 'graella quadrícula grid fr repeat minmax auto-fit auto-fill àrees responsive adaptable columnes files cel·les centrar alinear' },
@@ -21,6 +26,7 @@ const cssTopics = [
     { id: 'interactivity', title: 'Interactivitat', group: 'CSS aplicat', help: 'Explora canvis d’estat amb checkbox, radio i selectors CSS. Els exemples funcionen sense JavaScript.', keywords: 'interactivitat checked has germans toggle interruptor pestanyes carrusel flip targeta animació label input radio checkbox' },
     { id: 'responsive', title: 'Responsive', group: 'CSS aplicat', help: 'Canvia l’amplada de l’exemple per veure com s’adapta el disseny i quines regles CSS s’activen.', keywords: 'responsive mòbil tauleta escriptori adaptar adaptable media breakpoint punt ruptura clamp fluid columnes menú hamburguesa' },
     { id: 'examples', title: 'Exemples', group: 'CSS aplicat', help: 'Tria una secció, adapta-la i copia’n l’HTML i el CSS. Les interaccions dels exemples funcionen sense JavaScript.', keywords: 'exemples seccions copiar enganxar modern portada hero bento galeria tarifes acordió faq vidre frozen glass menú hamburguesa flex 1' },
+    { id: 'challenges', title: 'Reptes', group: 'Pràctica', help: 'Escriu el CSS necessari perquè el teu resultat sigui igual que l’objectiu. La comprovació mira el resultat, no les propietats que has fet servir.', keywords: 'reptes exercicis pràctica comprova objectiu repte' },
     { id: 'animations', title: 'Animacions', group: 'Moviment', help: 'Explora animacions amb fotogrames, compara com es reprodueixen i copia’n el CSS complet.', keywords: 'animation animation-name animation-play-state @keyframes fotogrames aparició lliscament pulsació rebot gir sacsejada animació' }
 ];
 let workspaceTopics = new Map();
@@ -68,7 +74,7 @@ function setupWorkspace() {
     examplesSection.innerHTML = '<summary><img class="icon" src="images/icons/examples.svg" alt=""><span>Exemples</span></summary><div class="section-content"></div>';
     main.append(examplesSection);
     workspaceTopics.set('examples', { section: examplesSection });
-    ['forms', 'interactivity', 'responsive'].forEach(id => {
+    ['forms', 'interactivity', 'responsive', 'selectors', 'cascade', 'units', 'colors', 'variables', 'challenges'].forEach(id => {
         const section = workspaceElement('details', 'section');
         section.innerHTML = '<summary><span>' + cssTopics.find(topic => topic.id === id).title + '</span></summary><div class="section-content"></div>';
         main.append(section);
@@ -87,7 +93,7 @@ function setupWorkspace() {
         <nav aria-label="Temes de CSS"></nav>
         <p id="search-empty" hidden>Cap resultat. Prova el nom d’una propietat.</p>`;
     const nav = sidebar.querySelector('nav');
-    ['Distribució', 'Caixa', 'Aparença', 'Text', 'Moviment', 'CSS aplicat'].forEach(name => {
+    ['Fonaments', 'Distribució', 'Caixa', 'Aparença', 'Text', 'Moviment', 'CSS aplicat', 'Pràctica'].forEach(name => {
         const group = workspaceElement('details', 'nav-group');
         group.open = true;
         group.append(workspaceElement('summary', '', name));
@@ -108,16 +114,21 @@ function setupWorkspace() {
     main.insertAdjacentHTML('afterbegin', `<header class="workspace-header">
         <div class="workspace-topline"><button type="button" id="menu-toggle" class="action-button" aria-expanded="false" aria-controls="topic-menu">☰ Temes</button><span id="topic-category" class="eyebrow"></span></div>
         <h1 id="topic-title"></h1><p id="topic-help"></p>
-        <div class="workspace-toolbar"><div class="workspace-actions"><button type="button" id="reset-example" class="action-button">Restableix</button></div></div>
+        <div class="workspace-toolbar"><div class="workspace-actions"><button type="button" id="copy-link" class="action-button" title="Copia un enllaç que obre aquest tema amb els valors actuals">Copia l’enllaç</button><button type="button" id="reset-example" class="action-button">Restableix</button></div></div>
         </header>`);
     const code = workspaceElement('section', 'code-panel');
     code.setAttribute('aria-label', 'Codi d’aquest exemple');
     code.innerHTML = `<div class="code-heading"><div class="code-tabs" role="tablist" aria-label="Llenguatge del codi"><button type="button" id="code-css-tab" role="tab" aria-selected="true" aria-controls="code-css-panel" data-code-language="css">CSS</button><button type="button" id="code-html-tab" role="tab" aria-selected="false" aria-controls="code-html-panel" tabindex="-1" data-code-language="html">HTML</button></div>
-        <div class="code-copy-actions"><button type="button" id="copy-css" class="action-button primary-button">Copia el CSS</button><button type="button" id="copy-html" class="action-button primary-button" hidden>Copia l’HTML</button></div></div>
+        <div class="code-copy-actions"><button type="button" id="toggle-full-css" class="action-button code-tool" aria-pressed="false" hidden>CSS complet</button><button type="button" id="toggle-code-edit" class="action-button code-tool" aria-pressed="false">Edita el codi</button><button type="button" id="copy-css" class="action-button primary-button">Copia el CSS</button><button type="button" id="copy-html" class="action-button primary-button" hidden>Copia l’HTML</button></div></div>
         <div class="code-content"><pre id="code-css-panel" role="tabpanel" aria-labelledby="code-css-tab" tabindex="0"><code id="generated-css"></code></pre>
-        <pre id="code-html-panel" class="code-inactive" role="tabpanel" aria-labelledby="code-html-tab" aria-hidden="true" tabindex="-1" inert><code id="generated-html"></code></pre></div>
+        <pre id="code-html-panel" class="code-inactive" role="tabpanel" aria-labelledby="code-html-tab" aria-hidden="true" tabindex="-1" inert><code id="generated-html"></code></pre>
+        <textarea id="edit-css" class="code-editor" aria-label="CSS editable" spellcheck="false" autocapitalize="off" autocomplete="off" hidden></textarea>
+        <textarea id="edit-html" class="code-editor" aria-label="HTML editable" spellcheck="false" autocapitalize="off" autocomplete="off" hidden></textarea></div>
+        <p id="code-context-note" class="code-note" hidden></p>
+        <ul id="code-issues" class="code-issues" role="status" hidden></ul>
         <p id="copy-status" class="sr-only" role="status"></p>`;
     main.append(code);
+    setupCodeTools(code);
     code.querySelectorAll('[data-code-language]').forEach(tab => {
         tab.addEventListener('click', () => selectCodeLanguage(tab.dataset.codeLanguage));
         tab.addEventListener('keydown', event => {
@@ -135,7 +146,7 @@ function setupWorkspace() {
         record.section.hidden = true;
         record.section.open = true;
         record.section.querySelector('summary').setAttribute('aria-hidden', 'true');
-        if (!['background', 'grid', 'position', 'animations', 'box-model', 'size', 'examples', 'forms', 'interactivity', 'responsive'].includes(topic.id)) prepareLesson(record);
+        if (!['background', 'grid', 'position', 'animations', 'box-model', 'size', 'examples', 'forms', 'interactivity', 'responsive', 'selectors', 'cascade', 'units', 'colors', 'variables', 'challenges'].includes(topic.id)) prepareLesson(record);
     });
     const setMenu = open => {
         document.body.classList.toggle('menu-open', open);
@@ -183,8 +194,8 @@ function setupWorkspace() {
     });
     async function copyCode(button, language) {
         const codeElement = document.getElementById(`generated-${language}`);
-        const source = codeElement.textContent;
-        const text = source;
+        // The panel may show a shortened view: copying always returns the complete, working code.
+        const text = currentCodeText(language);
         try {
             if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
             else {
@@ -218,14 +229,14 @@ function setupWorkspace() {
     ['input', 'change', 'click'].forEach(type => main.addEventListener(type, () => requestAnimationFrame(() => {
         if (workspaceReady) { improveControls(main); updateWorkspaceCode(); }
     }), true));
-    window.addEventListener('hashchange', () => selectTopic(location.hash.slice(1)));
+    window.addEventListener('hashchange', () => applyLocationState());
     const observer = new ResizeObserver(() => {
         const current = workspaceTopics.get(activeTopic);
         if (current?.section.querySelector('#boxmodel-canvas') && workspaceReady) showBoxModel();
         if (current?.section.querySelector('#size-canvas') && workspaceReady) showSizeExample();
     });
     observer.observe(main);
-    selectTopic(workspaceTopics.has(location.hash.slice(1)) ? location.hash.slice(1) : 'flexbox');
+    selectTopic(workspaceTopics.has(readLocationState().id) ? readLocationState().id : 'flexbox');
 }
 
 function normaliseSearch(text) {
@@ -318,7 +329,7 @@ function prepareLesson(record) {
 }
 
 function selectLessonGroup(record, index) {
-    if (record.groupIndex !== index) selectCodeLanguage('css');
+    if (record.groupIndex !== index) { leaveCodeEdit(); selectCodeLanguage('css'); }
     record.groupIndex = index;
     record.groups.forEach((group, i) => {
         group.layout.hidden = i !== index;
@@ -334,6 +345,7 @@ function selectLessonGroup(record, index) {
 
 function selectTopic(id, updateHash = false) {
     if (!workspaceTopics.has(id)) return;
+    if (activeTopic !== id) leaveCodeEdit();
     if (activeTopic !== id) workspaceTopics.get(activeTopic)?.onDeactivate?.();
     if (activeTopic !== id) selectCodeLanguage('css');
     activeTopic = id;
@@ -474,6 +486,28 @@ function finishWorkspace() {
     document.querySelector('.workspace-loading-status')?.remove();
     workspaceTopics.get(activeTopic)?.onActivate?.();
     updateWorkspaceCode();
+    applyLocationState();
+}
+
+/* A row whose selector is on «initial» writes no declaration: the browser keeps its default. */
+function rowIsInitial(row, controls) {
+    let selected = row.querySelector('.property-btn.selected');
+    if (!selected && controls.querySelectorAll('.property-row').length === 1) selected = controls.querySelector('.property-btn.selected');
+    if (selected) return selected.id.endsWith('-initial-btn') || Object.values(selected.dataset)[0] === 'initial';
+    return row.querySelector('.property-value')?.textContent.replace(/;$/, '').trim() === 'initial';
+}
+
+function isCssDefault(property, value) {
+    let probe = document.getElementById('css-default-probe');
+    if (!probe) {
+        probe = workspaceElement('div');
+        probe.id = 'css-default-probe';
+        probe.hidden = true;
+        probe.style.all = 'initial';
+        document.body.append(probe);
+    }
+    const initial = getComputedStyle(probe).getPropertyValue(property);
+    return initial === value || (property === 'font-weight' && value === 'normal' && initial === '400');
 }
 
 function generateLessonCss(record, group) {
@@ -493,9 +527,17 @@ function generateLessonCss(record, group) {
         declarations.set('padding', '12px');
         declarations.set('border', '4px solid #2563eb');
     }
+    group.unsetProperties = new Set();
     group.controls.querySelectorAll('.property-row').forEach(row => {
         const property = row.querySelector('.property-link')?.textContent.replace(':', '').trim();
         if (!property) return;
+        const unset = rowIsInitial(row, group.controls);
+        row.classList.toggle('is-initial', unset);
+        // A list left on the browser's default value needs no declaration either.
+        const list = row.querySelector('select');
+        const isDefault = !unset && Boolean(list) && isCssDefault(property, list.value);
+        row.classList.toggle('is-default', isDefault);
+        if (unset || isDefault) { group.unsetProperties.add(property); return; }
         const field = row.querySelector('input:not([type="range"]), select');
         const value = row.querySelector('.property-value')?.textContent.replace(/;$/, '').trim() || field?.value.trim();
         if (!value) return;
@@ -517,7 +559,7 @@ function generateLessonCss(record, group) {
         blocks.push('/* Aplica aquest selector al contenidor dels elements. */');
     } else if (record.topic.id === 'display') blocks.push('/* Aplica aquest selector als elements que vols modificar. */');
     blocks.push(`.exemple {\n${[...declarations].map(([property, value]) => `  ${property}: ${value};`).join('\n')}\n}`);
-    if (record.topic.id === 'columns') {
+    if (record.topic.id === 'columns' && document.getElementById('column-span-select').value !== 'none') {
         blocks.push(`.exemple > h3 {\n  column-span: ${document.getElementById('column-span-select').value};\n}`);
     }
     if (record.topic.id === 'transitions') {
@@ -545,7 +587,7 @@ function generateExampleSource(record, group) {
     const withContext = properties => {
         const body = css.match(/\.exemple \{\n([\s\S]*?)\n\}/)?.[1] || '';
         const names = new Set([...body.matchAll(/^\s*([a-z-]+):/gm)].map(match => match[1]));
-        const context = Object.entries(properties).filter(([name]) => !names.has(name));
+        const context = Object.entries(properties).filter(([name]) => !names.has(name) && !(name === 'background-color' && names.has('background')) && !group?.unsetProperties?.has(name));
         if (context.length) css = css.replace(/(\.exemple \{\n[\s\S]*?)(\n\})/, `$1\n${context.map(([name, value]) => `  ${name}: ${value};`).join('\n')}$2`);
     };
     if (!root) {
@@ -561,18 +603,32 @@ function generateExampleSource(record, group) {
         const properties = {};
         const names = ['box-sizing', 'padding', 'margin', 'border', 'border-radius', 'background', 'color', 'font-size', 'font-weight', 'line-height', 'text-align'];
         names.forEach(name => {
-            const value = computed.getPropertyValue(name);
-            if (['padding', 'margin', 'border-radius'].includes(name) && /^0px(?: 0px)*$/.test(value)) return;
+            const computedValue = computed.getPropertyValue(name);
+            // What the author wrote (10px auto) reads better than what the browser resolved (10px 66px).
+            let value = element.style.getPropertyValue(name) || computedValue;
+            if (['padding', 'margin', 'border-radius'].includes(name) && /^0px(?: 0px)*$/.test(computedValue)) return;
             if (name === 'border' && computed.borderTopWidth === '0px' && computed.borderRightWidth === '0px' && computed.borderBottomWidth === '0px' && computed.borderLeftWidth === '0px') return;
-            if (name === 'background' && computed.backgroundImage === 'none' && computed.backgroundColor === 'rgba(0, 0, 0, 0)') return;
-            if ((name === 'font-weight' && value === '400') || (name === 'text-align' && value === 'start')) return;
+            if (name === 'background') {
+                if (computed.backgroundImage === 'none') {
+                    if (computed.backgroundColor !== 'rgba(0, 0, 0, 0)') properties['background-color'] = computed.backgroundColor;
+                    return;
+                }
+                const plain = computed.backgroundRepeat === 'repeat' && computed.backgroundSize === 'auto' && computed.backgroundPosition === '0% 0%' && computed.backgroundAttachment === 'scroll';
+                if (!element.style.getPropertyValue(name) && plain) value = `${computed.backgroundColor === 'rgba(0, 0, 0, 0)' ? '' : `${computed.backgroundColor} `}${computed.backgroundImage}`;
+            }
+            if (name === 'line-height') {
+                if (computedValue === 'normal') return;
+                // A unitless ratio is how line-height is normally written, and it scales with the text.
+                value = String(Math.round(parseFloat(computedValue) / parseFloat(computed.fontSize) * 100) / 100);
+            }
+            if ((name === 'font-weight' && computedValue === '400') || (name === 'text-align' && computedValue === 'start')) return;
             if (value) properties[name] = value;
         });
         ['width', 'height', 'min-width', 'min-height', 'display', 'flex-direction', 'align-items', 'justify-content', 'overflow', 'text-shadow', 'object-fit'].forEach(name => {
             const specified = element.style.getPropertyValue(name);
             if (specified) properties[name] = specified;
-            else if (isRoot && name === 'display') properties[name] = computed.display;
-            else if (isRoot && ['flex-direction', 'align-items', 'justify-content'].includes(name) && computed.display.includes('flex')) properties[name] = computed.getPropertyValue(name);
+            else if (isRoot && name === 'display' && computed.display !== 'block') properties[name] = computed.display;
+            else if (isRoot && ['flex-direction', 'align-items', 'justify-content'].includes(name) && computed.display.includes('flex') && computed.getPropertyValue(name) !== 'normal') properties[name] = computed.getPropertyValue(name);
             else if (isRoot && name === 'text-shadow' && computed.textShadow !== 'none') properties[name] = computed.textShadow;
             else if (isRoot && name === 'object-fit' && element.tagName === 'IMG') properties[name] = computed.objectFit;
         });
@@ -629,7 +685,8 @@ function generateExampleSource(record, group) {
     }
     const childRules = childStyles.filter(item => Object.keys(item.properties).length).map(item => rule(item.selector, item.properties));
     if (childRules.length) css += `\n\n${childRules.join('\n\n')}`;
-    return { html, css };
+    // A rule with no explored declaration yet must not start with an empty line.
+    return { html, css: css.replace(/\{\n\n/g, '{\n') };
 }
 
 function selectCodeLanguage(language) {
@@ -649,9 +706,12 @@ function selectCodeLanguage(language) {
     });
     document.getElementById('copy-css').hidden = language !== 'css';
     document.getElementById('copy-html').hidden = language !== 'html';
+    syncCodeEditors();
 }
 
 function exampleProperties(record, css) {
+    const custom = record.groups?.[record.groupIndex || 0]?.codeProperties;
+    if (custom) return new Set(custom());
     const controls = ['grid', 'animations', 'box-model', 'size', 'examples', 'forms', 'interactivity', 'responsive'].includes(record.topic.id) ? record.groups[record.groupIndex].controls : record.section;
     const properties = new Set([...controls.querySelectorAll('.property-link')].map(link => link.textContent.split(':')[0].trim()));
     if (record.topic.id === 'box-model' && record.groups[record.groupIndex].lesson.id === 'border') properties.add('border');
@@ -701,21 +761,38 @@ function updateWorkspaceCode() {
     if (!workspaceReady) return;
     const record = workspaceTopics.get(activeTopic);
     const group = record.groups?.[record.groupIndex || 0];
+    rememberControlsBaseline(record, stateGroup(record));
+    scheduleLocationUpdate();
+    // While the student edits the code, the controls are paused and must not overwrite it.
+    if (codeEditState) return;
+    placeCodePanel(record);
     const source = generateExampleSource(record, group);
-    ['css', 'html'].forEach(language => {
-        const element = document.getElementById(`generated-${language}`);
-        if (element.textContent !== source[language]) {
-            if (language === 'html') element.textContent = source[language];
-            document.getElementById(`copy-${language}`).textContent = language === 'css' ? 'Copia el CSS' : 'Copia l’HTML';
-            document.getElementById('copy-status').textContent = '';
-        }
-        if (language === 'css') renderHighlightedCss(element, source.css, exampleProperties(record, source.css));
-    });
+    if (!record.rawCss && record.topic.group !== 'CSS aplicat') source.css = tidyCss(source.css);
+    if (source.css !== currentSource.css || source.html !== currentSource.html) {
+        document.getElementById('copy-css').textContent = 'Copia el CSS';
+        document.getElementById('copy-html').textContent = 'Copia l’HTML';
+        document.getElementById('copy-status').textContent = '';
+    }
+    currentSource = source;
+    const html = document.getElementById('generated-html');
+    if (html.textContent !== source.html) html.textContent = source.html;
+    const properties = exampleProperties(record, source.css);
+    const short = record.noCollapse || record.topic.group === 'CSS aplicat' ? null : collapseCss(source.css, properties);
+    const toggle = document.getElementById('toggle-full-css');
+    const note = document.getElementById('code-context-note');
+    toggle.hidden = !short;
+    toggle.setAttribute('aria-pressed', String(showFullCss));
+    note.hidden = !short || showFullCss;
+    if (short) note.textContent = `S’${short.hidden === 1 ? 'ha amagat 1 línia' : `han amagat ${short.hidden} línies`} de context que només preparen l’exemple. «Copia el CSS» copia el codi complet.`;
+    renderHighlightedCss(document.getElementById('generated-css'), short && !showFullCss ? short.text : source.css, properties);
 }
 
 function resetCurrentLesson() {
+    leaveCodeEdit();
     const record = workspaceTopics.get(activeTopic);
-    if (record.groups[record.groupIndex]?.reset) { record.groups[record.groupIndex].reset(); updateWorkspaceCode(); return; }
+    const stated = stateGroup(record);
+    if (stated) stated.lastPreset = -1;
+    if (record.groups?.[record.groupIndex]?.reset) { record.groups[record.groupIndex].reset(); updateWorkspaceCode(); return; }
     if (record.reset) { record.reset(); updateWorkspaceCode(); return; }
     const group = record.groups[record.groupIndex];
     group.listDefaults.forEach(({ list, count, add }) => {
