@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "nom": "Camí del riu",
+    "nivell": 1,
+    "distancia": "4 km",
+    "temps": "1 h",
+    "feta": true,
+    "descripcio": "Passeig pla que segueix el riu fins al molí vell.",
+    "punts": [
+      "Pont de fusta",
+      "Molí vell",
+      "Zona de pícnic"
+    ]
+  },
+  {
+    "id": 2,
+    "nom": "Volta a l'estany",
+    "nivell": 1,
+    "distancia": "6 km",
+    "temps": "1 h 30 min",
+    "feta": true,
+    "descripcio": "Circuit circular al voltant de l'estany, ideal per anar-hi amb família.",
+    "punts": [
+      "Mirador dels ànecs",
+      "Passarel·la",
+      "Font freda"
+    ]
+  },
+  {
+    "id": 3,
+    "nom": "Bosc de faigs",
+    "nivell": 2,
+    "distancia": "9 km",
+    "temps": "2 h 45 min",
+    "feta": false,
+    "descripcio": "Sender ombrívol que puja a poc a poc entre faigs centenaris.",
+    "punts": [
+      "Faig gros",
+      "Clariana",
+      "Cabana del pastor"
+    ]
+  },
+  {
+    "id": 4,
+    "nom": "Salt d'aigua",
+    "nivell": 2,
+    "distancia": "11 km",
+    "temps": "3 h 30 min",
+    "feta": true,
+    "descripcio": "Ruta amb trams de pedra que acaba al peu d'una cascada.",
+    "punts": [
+      "Gorg blau",
+      "Escales de pedra",
+      "Cascada"
+    ]
+  },
+  {
+    "id": 5,
+    "nom": "Coll del vent",
+    "nivell": 3,
+    "distancia": "14 km",
+    "temps": "5 h",
+    "feta": false,
+    "descripcio": "Pujada llarga i exposada fins al coll, amb vistes a les dues valls.",
+    "punts": [
+      "Tartera",
+      "Refugi lliure",
+      "Coll del vent"
+    ]
+  },
+  {
+    "id": 6,
+    "nom": "Cim de l'Àliga",
+    "nivell": 3,
+    "distancia": "18 km",
+    "temps": "7 h",
+    "feta": false,
+    "descripcio": "Ascensió exigent amb una grimpada final curta abans del cim.",
+    "punts": [
+      "Llac glaçat",
+      "Cresta",
+      "Cim de l'Àliga"
+    ]
+  }
+]

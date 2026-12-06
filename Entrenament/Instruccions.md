@@ -10,7 +10,7 @@ No són exàmens ni compten per a la nota: serveixen per agafar pràctica, detec
 |---|---|---|---|
 | [`RA1`](RA1/Instruccions.md) | Corregir documents HTML amb errors i crear pàgines enllaçades | 5 | uns 15 minuts |
 | [`RA2`](RA2/Instruccions.md) | Fer petits llocs web amb HTML i CSS a partir de dades: Flexbox, Grid i disseny adaptable | 16 | de 25 a 50 minuts |
-| [`RA3`](RA3/Instruccions.md) | Pàgines interactives i animades només amb CSS: mostrar i amagar contingut, animacions i scroll | 18 | de 30 a 40 minuts |
+| [`RA3`](RA3/Instruccions.md) | Pàgines interactives i animades només amb CSS: mostrar i amagar contingut, animacions i scroll | 19 | de 30 a 40 minuts |
 
 Cada carpeta té el seu `Instruccions.md` amb la llista d'exercicis i què es treballa a cadascun.
 

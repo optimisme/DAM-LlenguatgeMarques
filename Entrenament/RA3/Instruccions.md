@@ -1,6 +1,6 @@
 # Exercicis de pràctica — RA3
 
-Divuit exercicis per practicar el **RA3: Accedeix i manipula documents web utilitzant llenguatges de guions de client**, tots amb **HTML i CSS, sense JavaScript**.
+Dinou exercicis per practicar el **RA3: Accedeix i manipula documents web utilitzant llenguatges de guions de client**, tots amb **HTML i CSS, sense JavaScript**.
 
 Cada exercici té la seva carpeta, amb un `Enunciat.md` i una carpeta `web` amb la pàgina **ja maquetada**. També hi ha una carpeta `assets` amb una captura (`resultat.png`) i un vídeo (`resultat.mp4`) de com ha de quedar la pàgina un cop resolta. Quan l'exercici fa servir imatges (fons, personatges, objectes), ja les tens a `web/assets/` o `web/imatges/`: no n'has de buscar cap. La teva feina és afegir-hi el comportament que demana l'enunciat.
 
@@ -34,6 +34,7 @@ Components habituals de qualsevol web, fets amb controls de formulari ocults i `
 | 05 | `05-Filtre` | Filtre "El rebost" |
 | 13 | `13-FinestraModal` | Finestra modal "Reserva de pista" |
 | 14 | `14-Avisos` | Avisos que es poden tancar "Safata d'avisos" |
+| 19 | `19-LlistaDetall` | Llista i detall "Rutes de la Vall" |
 
 ### Activar i aturar animacions, i definir recorreguts
 

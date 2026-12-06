@@ -1,0 +1,106 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f6f8fb;
+  color: #172033;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.progres {
+  color: #5b6475;
+  text-align: center;
+}
+
+.rutes {
+  margin: 0 auto;
+  max-width: 760px;
+}
+
+/* ---------- Llista de rutes ---------- */
+.llista {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .llista {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.targeta {
+  align-items: flex-start;
+  background: white;
+  border: 2px solid #d5dbe6;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 84px;
+  padding: 10px 12px;
+}
+
+.dalt {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+}
+
+.numero {
+  background: #eaf1ff;
+  border-radius: 50%;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  width: 24px;
+}
+
+.nivell {
+  color: #5b6475;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.nom {
+  font-weight: bold;
+}
+
+.feta {
+  color: #15803d;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* ---------- Panell de detall ---------- */
+.panell {
+  background: white;
+  border: 1px solid #d5dbe6;
+  border-radius: 12px;
+  padding: 8px 20px 12px;
+}
+
+.panell h2 {
+  color: #2563eb;
+}
+
+.dades {
+  color: #5b6475;
+  font-weight: bold;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */
