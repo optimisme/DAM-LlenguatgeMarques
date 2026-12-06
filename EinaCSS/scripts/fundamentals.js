@@ -229,10 +229,6 @@ function fundSelectors() {
     const legend = fundEl('p', 'field-help', 'Especificitat (a, b, c): a = ids · b = classes, atributs i pseudo-classes · c = etiquetes i pseudo-elements. En una llista es mostra la més alta.');
     const info = fundEl('div', 'fund-info');
     info.append(count, spec);
-    const source = fundEl('pre', 'fund-source');
-    source.textContent = FUND_SEL_HTML;
-    source.tabIndex = 0;
-    source.setAttribute('aria-label', 'Codi HTML del document d’exemple');
     const explain = fundEl('p', 'fund-explain');
     explain.setAttribute('role', 'status');
     const error = fundEl('p', 'fund-error', 'Selector no vàlid. Es manté l’últim resultat vàlid.');
@@ -280,8 +276,8 @@ function fundSelectors() {
     });
     return {
         stage,
-        // The HTML sits right under the rendered result so both can be compared without scrolling.
-        below: [source, info],
+        // The HTML is not repeated here: it is in the HTML tab of the code panel.
+        below: [info],
         controls: [fundPanel('Prova un selector', buttons.el), explain, fieldWrap, error, legend],
         getSource: () => ({ html: FUND_SEL_HTML, css: fundRule(state.selector, ['background-color: #fde68a;', 'outline: 2px solid #d97706;']) }),
         reset: () => pick('p'),

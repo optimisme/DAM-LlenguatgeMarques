@@ -1,7 +1,6 @@
 /* Styles for the fundamentals lessons (selectors, cascade, units, colors, variables). */
 .fund-stage { box-sizing: border-box; background: white; border: 1px solid var(--line); border-radius: 12px; padding: 16px; min-height: 120px; max-width: 100%; overflow-x: auto; }
 .fund-stage-scroll { overflow-x: auto; }
-.fund-source { box-sizing: border-box; max-width: 100%; margin: 12px 0 0; padding: 12px; overflow-x: auto; background: #f4f6f9; border: 1px solid var(--line); border-radius: 8px; font: 12px/1.5 'Courier New', monospace; color: var(--ink); white-space: pre; }
 .fund-count, .fund-spec, .fund-readout, .fund-caption { margin: 10px 0 0; font-size: 13px; font-weight: 600; color: var(--ink); }
 .fund-spec, .fund-caption { font-weight: 400; color: var(--muted); font-family: 'Courier New', monospace; font-size: 12px; }
 .fund-info { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-top: 10px; }
