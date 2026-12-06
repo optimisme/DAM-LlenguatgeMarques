@@ -227,6 +227,8 @@ function fundSelectors() {
     count.setAttribute('role', 'status');
     const spec = fundEl('p', 'fund-spec');
     const legend = fundEl('p', 'field-help', 'Especificitat (a, b, c): a = ids · b = classes, atributs i pseudo-classes · c = etiquetes i pseudo-elements. En una llista es mostra la més alta.');
+    const info = fundEl('div', 'fund-info');
+    info.append(count, spec);
     const source = fundEl('pre', 'fund-source');
     source.textContent = FUND_SEL_HTML;
     source.tabIndex = 0;
@@ -278,8 +280,9 @@ function fundSelectors() {
     });
     return {
         stage,
-        below: [count, spec, legend, source],
-        controls: [fundPanel('Prova un selector', buttons.el), explain, fieldWrap, error],
+        // The HTML sits right under the rendered result so both can be compared without scrolling.
+        below: [source, info],
+        controls: [fundPanel('Prova un selector', buttons.el), explain, fieldWrap, error, legend],
         getSource: () => ({ html: FUND_SEL_HTML, css: fundRule(state.selector, ['background-color: #fde68a;', 'outline: 2px solid #d97706;']) }),
         reset: () => pick('p'),
         codeProperties: () => ['background-color', 'outline']
