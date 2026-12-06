@@ -1,0 +1,73 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #eef2f7;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Llista de notícies ---------- */
+.noticies {
+  margin: 0 auto;
+  max-width: 640px;
+}
+
+/* ---------- Notícia ---------- */
+.noticia {
+  background: white;
+  border-left: 6px solid transparent;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+  padding: 20px 24px;
+}
+
+.noticia h2 {
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.resum {
+  color: #475569;
+  font-weight: 600;
+  margin: 0;
+}
+
+.detall {
+  border-top: 1px dashed #cbd5e1;
+  line-height: 1.6;
+  margin-top: 12px;
+  padding-top: 4px;
+}
+
+/* ---------- Botó "Llegeix més" ---------- */
+.boto {
+  border: 1px solid #94a3b8;
+  border-radius: 999px;
+  color: #334155;
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 8px;
+  padding: 6px 16px;
+  user-select: none;
+}
+
+.boto:hover {
+  background: #f1f5f9;
+}
+
+.menys {
+  margin-left: 12px;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

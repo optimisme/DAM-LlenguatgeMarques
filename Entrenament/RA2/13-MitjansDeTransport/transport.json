@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nom": "Veler",
+    "medi": "mar",
+    "origen": "Egipte",
+    "us": "Navegació impulsada pel vent",
+    "arxiu": "mar-veler.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Tramvia",
+    "medi": "terra",
+    "origen": "Alemanya",
+    "us": "Transport urbà sobre carrils",
+    "arxiu": "terra-tramvia.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Globus aerostàtic",
+    "medi": "aire",
+    "origen": "França",
+    "us": "Vol gràcies a l'aire calent",
+    "arxiu": "aire-globus.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Bicicleta",
+    "medi": "terra",
+    "origen": "Alemanya",
+    "us": "Desplaçament amb pedals",
+    "arxiu": "terra-bicicleta.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Caiac",
+    "medi": "mar",
+    "origen": "Groenlàndia",
+    "us": "Navegació amb pala a l'aigua tranquil·la",
+    "arxiu": "mar-caiac.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Avioneta",
+    "medi": "aire",
+    "origen": "Estats Units",
+    "us": "Vols curts de pocs passatgers",
+    "arxiu": "aire-avioneta.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Ferri",
+    "medi": "mar",
+    "origen": "Regne Unit",
+    "us": "Travessies de passatgers i cotxes",
+    "arxiu": "mar-ferri.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Autobús",
+    "medi": "terra",
+    "origen": "França",
+    "us": "Transport col·lectiu per carretera",
+    "arxiu": "terra-autobus.svg"
+  },
+  {
+    "id": 9,
+    "nom": "Helicòpter",
+    "medi": "aire",
+    "origen": "Estats Units",
+    "us": "Enlairament i aterratge en vertical",
+    "arxiu": "aire-helicopter.svg"
+  }
+]

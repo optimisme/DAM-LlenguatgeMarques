@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nom": "Far de Cap de Creus",
+    "lloc": "Cadaqués",
+    "singularitat": "Vigila el punt més oriental de la península",
+    "arxiu": "far-capdecreus.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Far de Sant Sebastià",
+    "lloc": "Llafranc",
+    "singularitat": "S'aixeca dalt d'un cim sobre el mar",
+    "arxiu": "far-santsebastia.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Far de Buda",
+    "lloc": "Delta de l'Ebre",
+    "singularitat": "Una torre entre sorra i llacunes",
+    "arxiu": "far-buda.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Far de Cap Salou",
+    "lloc": "Salou",
+    "singularitat": "Il·lumina la costa durant la nit",
+    "arxiu": "far-capsalou.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Far de Tossa",
+    "lloc": "Tossa de Mar",
+    "singularitat": "Dins del recinte emmurallat de la Vila Vella",
+    "arxiu": "far-tossa.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Far de la Mola",
+    "lloc": "Formentera",
+    "singularitat": "Dalt d'un penya-segat altíssim",
+    "arxiu": "far-lamola.svg"
+  }
+]

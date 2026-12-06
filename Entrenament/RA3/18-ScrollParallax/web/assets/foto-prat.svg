@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="cel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#cel)"/>
+  <circle cx="110" cy="80" r="34" fill="#fde047"/>
+  <path d="M0 200 Q160 130 320 190 Q480 250 640 170 L640 360 L0 360 Z" fill="#84cc16"/>
+  <path d="M0 270 Q200 220 400 270 Q540 300 640 260 L640 360 L0 360 Z" fill="#65a30d"/>
+  <g stroke="#3f6212" stroke-width="3">
+    <line x1="80" y1="290" x2="80" y2="335"/>
+    <line x1="200" y1="270" x2="200" y2="320"/>
+    <line x1="330" y1="300" x2="330" y2="350"/>
+    <line x1="450" y1="280" x2="450" y2="330"/>
+    <line x1="560" y1="300" x2="560" y2="345"/>
+  </g>
+  <g>
+    <circle cx="80" cy="285" r="13" fill="#f43f5e"/>
+    <circle cx="200" cy="265" r="13" fill="#facc15"/>
+    <circle cx="330" cy="295" r="13" fill="#ffffff"/>
+    <circle cx="450" cy="275" r="13" fill="#f43f5e"/>
+    <circle cx="560" cy="295" r="13" fill="#a855f7"/>
+  </g>
+  <g fill="#92400e">
+    <circle cx="80" cy="285" r="4"/>
+    <circle cx="200" cy="265" r="4"/>
+    <circle cx="330" cy="295" r="4"/>
+    <circle cx="450" cy="275" r="4"/>
+    <circle cx="560" cy="295" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Ferri",
+    "propulsio": "motor",
+    "epoca": "Segle XX",
+    "us": "Transport de passatgers i cotxes",
+    "arxiu": "motor-ferri.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Caravel·la",
+    "propulsio": "vela",
+    "epoca": "Segle XV",
+    "us": "Exploració dels oceans",
+    "arxiu": "vela-caravella.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Goleta",
+    "propulsio": "vela",
+    "epoca": "Segle XVIII",
+    "us": "Transport de mercaderies",
+    "arxiu": "vela-goleta.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Creuer",
+    "propulsio": "motor",
+    "epoca": "Segle XX",
+    "us": "Viatges turístics",
+    "arxiu": "motor-creuer.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Petrolier",
+    "propulsio": "motor",
+    "epoca": "Segle XX",
+    "us": "Transport de petroli",
+    "arxiu": "motor-petrolier.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Balandre",
+    "propulsio": "vela",
+    "epoca": "Segle XX",
+    "us": "Esport i lleure",
+    "arxiu": "vela-balandre.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Remolcador",
+    "propulsio": "motor",
+    "epoca": "Segle XIX",
+    "us": "Arrossegar altres vaixells",
+    "arxiu": "motor-remolcador.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Clíper",
+    "propulsio": "vela",
+    "epoca": "Segle XIX",
+    "us": "Comerç del te",
+    "arxiu": "vela-cliper.svg"
+  }
+]

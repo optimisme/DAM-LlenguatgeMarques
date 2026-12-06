@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "titol": "Dades personals",
+    "text": "Prepara la informació que et demanarem.",
+    "llista": [
+      "Nom i cognoms",
+      "Any de naixement",
+      "Telèfon de contacte"
+    ]
+  },
+  {
+    "id": 2,
+    "titol": "Distància",
+    "text": "Tria la cursa que vols fer.",
+    "llista": [
+      "5 km — Popular",
+      "10 km — Clàssica",
+      "21 km — Mitja marató"
+    ]
+  },
+  {
+    "id": 3,
+    "titol": "Samarreta",
+    "text": "Tria la talla de la samarreta tècnica.",
+    "llista": [
+      "Talla S",
+      "Talla M",
+      "Talla L"
+    ]
+  },
+  {
+    "id": 4,
+    "titol": "Resum",
+    "text": "Abans d'acabar, revisa-ho tot.",
+    "llista": [
+      "Comprova les dades",
+      "Recull el dorsal dissabte",
+      "La sortida és diumenge a les 9:00"
+    ]
+  }
+]

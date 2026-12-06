@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="aigua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#aigua)"/>
+  <g fill="#ffffff" opacity="0.12">
+    <path d="M120 0 L200 0 L150 330 L40 330 Z"/>
+    <path d="M360 0 L420 0 L400 330 L300 330 Z"/>
+  </g>
+  <rect y="330" width="640" height="70" fill="#fde68a"/>
+  <path d="M0 330 Q80 318 160 330 T320 330 T480 330 T640 330 V342 H0 Z" fill="#fcd34d"/>
+  <path d="M450 350 V320 Q450 262 515 260 Q590 260 600 310 V350 Z" fill="#6b7280"/>
+  <path d="M515 260 Q590 260 600 310 V350 H560 Q580 300 515 260 Z" fill="#4b5563"/>
+  <path d="M470 290 Q490 272 510 280" fill="none" stroke="#9ca3af" stroke-width="5" stroke-linecap="round"/>
+  <path d="M71 340 C50 300 90 270 68 190 C80 270 95 300 71 340 Z" fill="#15803d"/>
+  <path d="M60 340 C30 290 54 250 44 215 C62 250 66 300 60 340 Z" fill="#16a34a"/>
+  <path d="M74 340 C100 300 100 250 112 225 C108 262 92 300 82 340 Z" fill="#22c55e"/>
+</svg>

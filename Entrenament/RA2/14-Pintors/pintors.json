@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Pablo Picasso",
+    "epoca": "modern",
+    "pais": "Espanya",
+    "obra": "Guernica",
+    "arxiu": "modern-picasso.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Diego Velázquez",
+    "epoca": "classic",
+    "pais": "Espanya",
+    "obra": "Les Menines",
+    "arxiu": "classic-velazquez.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Vincent van Gogh",
+    "epoca": "modern",
+    "pais": "Països Baixos",
+    "obra": "La nit estrellada",
+    "arxiu": "modern-vangogh.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Leonardo da Vinci",
+    "epoca": "classic",
+    "pais": "Itàlia",
+    "obra": "La Gioconda",
+    "arxiu": "classic-leonardo.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Rembrandt",
+    "epoca": "classic",
+    "pais": "Països Baixos",
+    "obra": "La ronda de nit",
+    "arxiu": "classic-rembrandt.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Salvador Dalí",
+    "epoca": "modern",
+    "pais": "Catalunya",
+    "obra": "La persistència de la memòria",
+    "arxiu": "modern-dali.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Joan Miró",
+    "epoca": "modern",
+    "pais": "Catalunya",
+    "obra": "El carnaval d'Arlequí",
+    "arxiu": "modern-miro.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Francisco de Goya",
+    "epoca": "classic",
+    "pais": "Espanya",
+    "obra": "Els afusellaments del 3 de maig",
+    "arxiu": "classic-goya.svg"
+  }
+]

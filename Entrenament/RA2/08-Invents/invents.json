@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Telèfon",
+    "segle": "xix",
+    "inventor": "Alexander Graham Bell",
+    "any": "1876",
+    "arxiu": "xix-telefon.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Cremallera",
+    "segle": "xx",
+    "inventor": "Gideon Sundback",
+    "any": "1913",
+    "arxiu": "xx-cremallera.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Helicòpter",
+    "segle": "xx",
+    "inventor": "Igor Sikorsky",
+    "any": "1939",
+    "arxiu": "xx-helicopter.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Bombeta",
+    "segle": "xix",
+    "inventor": "Thomas Edison",
+    "any": "1879",
+    "arxiu": "xix-bombeta.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Telègraf",
+    "segle": "xix",
+    "inventor": "Samuel Morse",
+    "any": "1837",
+    "arxiu": "xix-telegraf.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Televisor",
+    "segle": "xx",
+    "inventor": "John Logie Baird",
+    "any": "1926",
+    "arxiu": "xx-televisor.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Daguerreotip",
+    "segle": "xix",
+    "inventor": "Louis Daguerre",
+    "any": "1839",
+    "arxiu": "xix-daguerreotip.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Bolígraf",
+    "segle": "xx",
+    "inventor": "László Bíró",
+    "any": "1938",
+    "arxiu": "xx-boligraf.svg"
+  }
+]

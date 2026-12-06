@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#bfe3f5"/>
+  <path d="M0 140h320v60h-320z" fill="#2a6f9e"/>
+  <polygon points="30,124 290,124 262,152 56,152" fill="#1c2f55"/>
+  <path d="M54 100h212v24h-212z" fill="#ffffff"/>
+  <path d="M74 76h172v24h-172z" fill="#f4f4f4"/>
+  <path d="M100 54h112v22h-112z" fill="#ffffff"/>
+  <path d="M140 28h20v28h-20zM178 28h20v28h-20z" fill="#c8323c"/>
+  <path d="M70 108h12v8h-12zM94 108h12v8h-12zM118 108h12v8h-12zM142 108h12v8h-12zM166 108h12v8h-12zM190 108h12v8h-12zM214 108h12v8h-12zM238 108h12v8h-12zM90 84h12v8h-12zM114 84h12v8h-12zM138 84h12v8h-12zM162 84h12v8h-12zM186 84h12v8h-12zM210 84h12v8h-12z" fill="#4aa3d6"/>
+  <path d="M0 152 Q20 142 40 152 T80 152 T120 152 T160 152 T200 152 T240 152 T280 152 T320 152" fill="none" stroke="#8cc3e0" stroke-width="3" stroke-linecap="round"/>
+</svg>

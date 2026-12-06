@@ -1,0 +1,98 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #e8eef5;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Botó ---------- */
+.controls {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.boto {
+  background: #e5e7eb;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  color: #1f2937;
+  display: inline-flex;
+  font-weight: 700;
+  gap: 14px;
+  padding: 10px 24px;
+  user-select: none;
+}
+
+.boto:hover {
+  background: #d1d5db;
+}
+
+/* ---------- Circuit ---------- */
+.circuit {
+  background-color: #4ade80;
+  background-image: url("assets/fons.svg");
+  background-size: 580px 380px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  height: 380px;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  width: 580px;
+}
+
+.punt {
+  align-items: center;
+  background: #facc15;
+  border-radius: 50%;
+  color: #1f2937;
+  display: flex;
+  font-size: 15px;
+  font-weight: 700;
+  height: 28px;
+  justify-content: center;
+  position: absolute;
+  width: 28px;
+}
+
+.punt-a {
+  left: 4px;
+  top: 4px;
+}
+
+.punt-b {
+  left: 548px;
+  top: 4px;
+}
+
+.punt-c {
+  left: 548px;
+  top: 348px;
+}
+
+.punt-d {
+  left: 4px;
+  top: 348px;
+}
+
+/* ---------- Cotxe (vista superior, mira cap a la dreta) ---------- */
+.cotxe {
+  height: 40px;
+  left: 40px;
+  position: absolute;
+  top: 40px;
+  width: 40px;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

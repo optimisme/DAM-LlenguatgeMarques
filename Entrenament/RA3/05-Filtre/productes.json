@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nom": "Poma",
+    "categoria": "fruita",
+    "origen": "Lleida",
+    "icona": "🍎"
+  },
+  {
+    "id": 2,
+    "nom": "Pastanaga",
+    "categoria": "verdura",
+    "origen": "Maresme",
+    "icona": "🥕"
+  },
+  {
+    "id": 3,
+    "nom": "Formatge",
+    "categoria": "lactic",
+    "origen": "Pirineu",
+    "icona": "🧀"
+  },
+  {
+    "id": 4,
+    "nom": "Maduixa",
+    "categoria": "fruita",
+    "origen": "Maresme",
+    "icona": "🍓"
+  },
+  {
+    "id": 5,
+    "nom": "Enciam",
+    "categoria": "verdura",
+    "origen": "Baix Llobregat",
+    "icona": "🥬"
+  },
+  {
+    "id": 6,
+    "nom": "Llet",
+    "categoria": "lactic",
+    "origen": "Empordà",
+    "icona": "🥛"
+  },
+  {
+    "id": 7,
+    "nom": "Préssec",
+    "categoria": "fruita",
+    "origen": "Lleida",
+    "icona": "🍑"
+  },
+  {
+    "id": 8,
+    "nom": "Tomàquet",
+    "categoria": "verdura",
+    "origen": "Maresme",
+    "icona": "🍅"
+  }
+]

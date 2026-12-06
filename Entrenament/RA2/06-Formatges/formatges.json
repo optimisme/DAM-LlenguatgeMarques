@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Emmental",
+    "llet": "vaca",
+    "origen": "Suïssa",
+    "textura": "Pasta dura amb forats",
+    "arxiu": "vaca-emmental.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Valençay",
+    "llet": "cabra",
+    "origen": "França",
+    "textura": "Pasta tova en forma de piràmide",
+    "arxiu": "cabra-valencay.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Rocamadour",
+    "llet": "cabra",
+    "origen": "França",
+    "textura": "Pasta tova i petita",
+    "arxiu": "cabra-rocamadour.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Brie",
+    "llet": "vaca",
+    "origen": "França",
+    "textura": "Pasta tova i crosta blanca",
+    "arxiu": "vaca-brie.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Camembert",
+    "llet": "vaca",
+    "origen": "França",
+    "textura": "Pasta tova i cremosa",
+    "arxiu": "vaca-camembert.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Garrotxa",
+    "llet": "cabra",
+    "origen": "Catalunya",
+    "textura": "Pasta semitova amb crosta de floridura",
+    "arxiu": "cabra-garrotxa.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Cheddar",
+    "llet": "vaca",
+    "origen": "Anglaterra",
+    "textura": "Pasta dura i compacta",
+    "arxiu": "vaca-cheddar.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Crottin de Chavignol",
+    "llet": "cabra",
+    "origen": "França",
+    "textura": "Pasta dura i granulosa",
+    "arxiu": "cabra-crottin.svg"
+  }
+]

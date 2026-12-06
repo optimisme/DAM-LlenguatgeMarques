@@ -1,0 +1,116 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #eef0f4;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Escena ---------- */
+.escena {
+  align-items: flex-start;
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+}
+
+/* ---------- Edifici ---------- */
+.edifici {
+  background-color: #f9fafb;
+  background-image: url("assets/fons.svg");
+  background-size: 320px 400px;
+  border-radius: 4px;
+  box-shadow: 0 0 0 4px #6b7280;
+  height: 400px;
+  position: relative;
+  width: 320px;
+}
+
+.planta {
+  height: 100px;
+  position: relative;
+}
+
+.nom {
+  font-weight: 700;
+  left: 16px;
+  position: absolute;
+  top: 38px;
+}
+
+.llum {
+  background: #9ca3af;
+  border-radius: 50%;
+  height: 18px;
+  left: 140px;
+  position: absolute;
+  top: 41px;
+  width: 18px;
+}
+
+/* ---------- Cabina ---------- */
+.cabina {
+  height: 90px;
+  left: 200px;
+  position: absolute;
+  top: 305px;
+  width: 80px;
+  z-index: 2;
+}
+
+/* ---------- Tauler ---------- */
+.tauler {
+  align-items: center;
+  background: #374151;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  width: 150px;
+}
+
+.pantalla {
+  background: #111827;
+  border-radius: 8px;
+  color: #4ade80;
+  font-family: ui-monospace, monospace;
+  font-size: 40px;
+  font-weight: 700;
+  padding: 8px;
+  text-align: center;
+  text-shadow: 0 0 8px rgba(74, 222, 128, 0.7);
+  white-space: nowrap;
+  width: 100%;
+}
+
+.boto {
+  align-items: center;
+  background: #e5e7eb;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  color: #1f2937;
+  display: flex;
+  font-size: 24px;
+  font-weight: 700;
+  height: 56px;
+  justify-content: center;
+  user-select: none;
+  width: 56px;
+}
+
+.boto:hover {
+  background: #fde68a;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

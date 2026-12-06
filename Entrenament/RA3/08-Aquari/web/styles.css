@@ -1,0 +1,71 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #e0f2fe;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Controls ---------- */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.boto {
+  background: white;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  color: #0c4a6e;
+  font-weight: 700;
+  padding: 10px 20px;
+  user-select: none;
+}
+
+.boto:hover {
+  background: #bae6fd;
+}
+
+/* ---------- Aquari ---------- */
+.aquari {
+  background-color: #0c4a6e;
+  background-image: url("assets/fons.svg");
+  background-size: 640px 400px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  height: 400px;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  width: 640px;
+}
+
+/* ---------- Animals ---------- */
+.animal {
+  line-height: 0;
+  position: absolute;
+}
+
+.cos {
+  display: inline-block;
+}
+
+.cos img {
+  display: block;
+  height: 64px;
+  width: 64px;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

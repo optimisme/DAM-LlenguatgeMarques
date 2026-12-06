@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "tipus": "info",
+    "titol": "Nova tasca",
+    "text": "Tens una tasca nova de Llenguatges de marques."
+  },
+  {
+    "id": 2,
+    "tipus": "exit",
+    "titol": "Entrega rebuda",
+    "text": "Hem rebut la teva pràctica de CSS."
+  },
+  {
+    "id": 3,
+    "tipus": "alerta",
+    "titol": "Termini proper",
+    "text": "El projecte s'ha d'entregar divendres."
+  },
+  {
+    "id": 4,
+    "tipus": "info",
+    "titol": "Canvi d'aula",
+    "text": "Dijous la classe es fa a l'aula 2.3."
+  }
+]

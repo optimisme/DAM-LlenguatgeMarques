@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Sardana",
+    "tipus": "grup",
+    "origen": "Catalunya",
+    "musica": "Cobla",
+    "arxiu": "grup-sardana.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Tango",
+    "tipus": "parella",
+    "origen": "Argentina",
+    "musica": "Bandoneó i guitarra",
+    "arxiu": "parella-tango.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Salsa",
+    "tipus": "parella",
+    "origen": "Cuba",
+    "musica": "Percussió i metalls",
+    "arxiu": "parella-salsa.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Sirtaki",
+    "tipus": "grup",
+    "origen": "Grècia",
+    "musica": "Bouzouki",
+    "arxiu": "grup-sirtaki.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Haka",
+    "tipus": "grup",
+    "origen": "Nova Zelanda",
+    "musica": "Veus i cops al pit",
+    "arxiu": "grup-haka.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Vals",
+    "tipus": "parella",
+    "origen": "Àustria",
+    "musica": "Orquestra de corda",
+    "arxiu": "parella-vals.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Merengue",
+    "tipus": "parella",
+    "origen": "República Dominicana",
+    "musica": "Acordió i tambora",
+    "arxiu": "parella-merengue.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Hora",
+    "tipus": "grup",
+    "origen": "Romania",
+    "musica": "Violí i acordió",
+    "arxiu": "grup-hora.svg"
+  }
+]

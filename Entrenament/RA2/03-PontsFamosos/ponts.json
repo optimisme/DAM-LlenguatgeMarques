@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nom": "Pont de Brooklyn",
+    "ciutat": "Nova York",
+    "curiositat": "Penja de cables d'acer entre dues torres de pedra",
+    "arxiu": "pont-brooklyn.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Golden Gate",
+    "ciutat": "San Francisco",
+    "curiositat": "Té un característic color vermell taronja",
+    "arxiu": "pont-goldengate.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Pont de Rialto",
+    "ciutat": "Venècia",
+    "curiositat": "Un gran arc de pedra sobre el Gran Canal",
+    "arxiu": "pont-rialto.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Pont de Carles",
+    "ciutat": "Praga",
+    "curiositat": "Està decorat amb estàtues barroques",
+    "arxiu": "pont-carles.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Tower Bridge",
+    "ciutat": "Londres",
+    "curiositat": "S'obre per deixar passar els vaixells",
+    "arxiu": "pont-tower.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Pont del Diable",
+    "ciutat": "Martorell",
+    "curiositat": "Un arc medieval sobre el Llobregat",
+    "arxiu": "pont-diable.svg"
+  }
+]

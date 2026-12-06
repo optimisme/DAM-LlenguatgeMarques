@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nom": "Rovelló",
+    "habitat": "Pinedes",
+    "temporada": "Tardor",
+    "arxiu": "bolet-rovello.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Cep",
+    "habitat": "Boscos de faig",
+    "temporada": "Setembre i octubre",
+    "arxiu": "bolet-cep.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Rossinyol",
+    "habitat": "Boscos humits",
+    "temporada": "Estiu i tardor",
+    "arxiu": "bolet-rossinyol.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Ou de reig",
+    "habitat": "Alzinars",
+    "temporada": "Finals d'estiu",
+    "arxiu": "bolet-oudereig.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Moixernó",
+    "habitat": "Prats de muntanya",
+    "temporada": "Primavera",
+    "arxiu": "bolet-moixerno.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Múrgola",
+    "habitat": "Vores de riu",
+    "temporada": "Primavera",
+    "arxiu": "bolet-murgola.svg"
+  }
+]

@@ -1,0 +1,103 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #ecfdf5;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Línia de progrés ---------- */
+.linia {
+  background: #16a34a;
+  height: 100%;
+  left: 24px;
+  position: fixed;
+  top: 0;
+  transform-origin: top;
+  width: 6px;
+}
+
+/* ---------- Portada ---------- */
+.portada {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 80vh;
+  text-align: center;
+}
+
+.portada h1 {
+  color: #14532d;
+  font-size: 2.6rem;
+  margin-bottom: 8px;
+}
+
+.portada p {
+  color: #3f6212;
+  font-size: 1.2rem;
+}
+
+/* ---------- Ruta ---------- */
+.ruta {
+  overflow-x: clip;
+  padding-bottom: 40vh;
+}
+
+.etapa {
+  background: white;
+  border-left: 6px solid #16a34a;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin: 0 auto 40vh;
+  max-width: 520px;
+  padding: 20px 24px;
+}
+
+.etapa:last-child {
+  margin-bottom: 0;
+}
+
+.etapa .icona {
+  display: block;
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.etapa h2 {
+  color: #14532d;
+  margin: 8px 0;
+}
+
+.etapa p {
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ---------- Avís ---------- */
+.avis {
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  border-radius: 10px;
+  bottom: 16px;
+  color: #78350f;
+  font-weight: 600;
+  left: 50%;
+  margin: 0;
+  max-width: 90%;
+  padding: 12px 18px;
+  position: fixed;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

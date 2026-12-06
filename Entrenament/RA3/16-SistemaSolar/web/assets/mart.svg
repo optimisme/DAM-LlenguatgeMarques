@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="terra" cx="0.35" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#fdba74"/>
+      <stop offset="0.55" stop-color="#ea580c"/>
+      <stop offset="1" stop-color="#7c2d12"/>
+    </radialGradient>
+    <clipPath id="disc"><circle cx="50" cy="50" r="48"/></clipPath>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#terra)"/>
+  <g clip-path="url(#disc)">
+    <ellipse cx="50" cy="3" rx="22" ry="11" fill="#ffffff" opacity="0.9"/>
+    <path d="M14 48C26 40 34 52 46 46C54 44 52 56 42 60C30 64 18 62 14 48Z" fill="#7c2d12" opacity="0.45"/>
+    <path d="M58 66C68 60 80 66 82 74C76 84 62 82 58 66Z" fill="#7c2d12" opacity="0.4"/>
+    <circle cx="68" cy="38" r="6" fill="#9a3412" opacity="0.5"/>
+  </g>
+</svg>

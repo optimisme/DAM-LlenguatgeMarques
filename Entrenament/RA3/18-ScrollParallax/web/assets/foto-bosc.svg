@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="fons" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bbf7d0"/>
+      <stop offset="1" stop-color="#86efac"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#fons)"/>
+  <g fill="#4d7c0f">
+    <path d="M90 120 L140 230 L40 230 Z"/>
+    <path d="M300 100 L350 220 L250 220 Z"/>
+    <path d="M520 125 L570 235 L470 235 Z"/>
+  </g>
+  <g fill="#166534">
+    <path d="M200 90 L260 240 L140 240 Z"/>
+    <path d="M200 140 L270 290 L130 290 Z"/>
+    <path d="M420 80 L490 250 L350 250 Z"/>
+    <path d="M420 140 L500 300 L340 300 Z"/>
+  </g>
+  <g fill="#14532d">
+    <path d="M90 130 L170 330 L10 330 Z"/>
+    <path d="M320 150 L410 360 L230 360 Z"/>
+    <path d="M560 120 L650 340 L470 340 Z"/>
+  </g>
+  <g fill="#78350f">
+    <rect x="193" y="290" width="14" height="40"/>
+    <rect x="413" y="300" width="14" height="40"/>
+  </g>
+  <rect y="335" width="640" height="25" fill="#365314"/>
+</svg>

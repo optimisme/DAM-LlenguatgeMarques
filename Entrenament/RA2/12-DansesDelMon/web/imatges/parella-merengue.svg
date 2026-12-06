@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#0f6b6b"/>
+  <path d="M0 170h320v30h-320z" fill="#e8cf94"/>
+  <circle cx="268" cy="40" r="20" fill="#ffd23f"/>
+  <path d="M20 20 Q50 40 60 80 M20 20 Q60 20 80 50 M20 20 Q30 50 20 90" fill="none" stroke="#2e9e5b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="112" cy="58" r="11" fill="#f2c9a0"/>
+  <rect x="98" y="72" width="28" height="58" rx="6" fill="#ffffff"/>
+  <g fill="#2b3f66">
+    <path d="M100 130h11v42h-11z"/>
+    <path d="M116 130h11v42h-11z"/>
+  </g>
+  <circle cx="208" cy="58" r="11" fill="#f2c9a0"/>
+  <polygon points="196,72 220,72 236,130 182,130" fill="#ff7a3a"/>
+  <g fill="#f2c9a0">
+    <path d="M190 130h11v42h-11z"/>
+    <path d="M210 130h11v42h-11z"/>
+  </g>
+  <path d="M124 90 L186 90" fill="none" stroke="#f2c9a0" stroke-width="6" stroke-linecap="round"/>
+</svg>

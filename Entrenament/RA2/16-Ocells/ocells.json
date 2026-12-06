@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nom": "Flamenc",
+    "grup": "aquatic",
+    "habitat": "Llacunes salades",
+    "aliment": "Algues i petits crustacis",
+    "arxiu": "aquatic-flamenc.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Àguila daurada",
+    "grup": "rapinyaire",
+    "habitat": "Muntanyes rocoses",
+    "aliment": "Conills i llebres",
+    "arxiu": "rapinyaire-aguila.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Cigne mut",
+    "grup": "aquatic",
+    "habitat": "Estanys i rius",
+    "aliment": "Plantes aquàtiques",
+    "arxiu": "aquatic-cigne.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Falcó pelegrí",
+    "grup": "rapinyaire",
+    "habitat": "Penya-segats i ciutats",
+    "aliment": "Ocells en ple vol",
+    "arxiu": "rapinyaire-falco.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Voltor negre",
+    "grup": "rapinyaire",
+    "habitat": "Boscos de pins",
+    "aliment": "Animals morts",
+    "arxiu": "rapinyaire-voltor.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Pingüí emperador",
+    "grup": "aquatic",
+    "habitat": "Gel de l'Antàrtida",
+    "aliment": "Peixos i calamars",
+    "arxiu": "aquatic-pingui.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Duc",
+    "grup": "rapinyaire",
+    "habitat": "Cingles i boscos",
+    "aliment": "Rosegadors i conills",
+    "arxiu": "rapinyaire-duc.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Pelicà",
+    "grup": "aquatic",
+    "habitat": "Deltes i llacs",
+    "aliment": "Peixos",
+    "arxiu": "aquatic-pelica.svg"
+  },
+  {
+    "id": 9,
+    "nom": "Xoriguer",
+    "grup": "rapinyaire",
+    "habitat": "Camps oberts",
+    "aliment": "Ratolins i insectes",
+    "arxiu": "rapinyaire-xoriguer.svg"
+  },
+  {
+    "id": 10,
+    "nom": "Ànec collverd",
+    "grup": "aquatic",
+    "habitat": "Basses i canyars",
+    "aliment": "Llavors i insectes",
+    "arxiu": "aquatic-anec.svg"
+  },
+  {
+    "id": 11,
+    "nom": "Aligot comú",
+    "grup": "rapinyaire",
+    "habitat": "Boscos i prats",
+    "aliment": "Ratolins i rèptils",
+    "arxiu": "rapinyaire-aligot.svg"
+  },
+  {
+    "id": 12,
+    "nom": "Gavina",
+    "grup": "aquatic",
+    "habitat": "Costes i ports",
+    "aliment": "Peixos i deixalles",
+    "arxiu": "aquatic-gavina.svg"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titol": "Jornada de portes obertes",
+    "resum": "Dissabte l'institut obre les portes a les famílies.",
+    "detall": "Hi haurà visites guiades cada hora, de 10:00 a 13:00, i els alumnes de segon ensenyaran els seus projectes als tallers."
+  },
+  {
+    "id": 2,
+    "titol": "Nou taller de robòtica",
+    "resum": "Comença un taller per construir i programar robots.",
+    "detall": "Es farà els dimecres a la tarda a l'aula 12. Les places són limitades i cal apuntar-s'hi a consergeria."
+  },
+  {
+    "id": 3,
+    "titol": "Sortida al delta",
+    "resum": "Els grups de primer visitaran el delta de l'Ebre.",
+    "detall": "La sortida és el dia 14. Cal portar esmorzar, aigua i calçat còmode. L'autocar surt a les 8:00 del davant de l'institut."
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Etna",
+    "estat": "actiu",
+    "pais": "Itàlia",
+    "altura": "3.357 m",
+    "arxiu": "actiu-etna.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Estromboli",
+    "estat": "actiu",
+    "pais": "Itàlia",
+    "altura": "924 m",
+    "arxiu": "actiu-stromboli.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Kilauea",
+    "estat": "actiu",
+    "pais": "Estats Units",
+    "altura": "1.247 m",
+    "arxiu": "actiu-kilauea.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Vesuvi",
+    "estat": "actiu",
+    "pais": "Itàlia",
+    "altura": "1.281 m",
+    "arxiu": "actiu-vesuvi.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Kilimanjaro",
+    "estat": "adormit",
+    "pais": "Tanzània",
+    "altura": "5.895 m",
+    "arxiu": "adormit-kilimanjaro.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Fuji",
+    "estat": "adormit",
+    "pais": "Japó",
+    "altura": "3.776 m",
+    "arxiu": "adormit-fuji.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Elbrús",
+    "estat": "adormit",
+    "pais": "Rússia",
+    "altura": "5.642 m",
+    "arxiu": "adormit-elbrus.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Mont Hood",
+    "estat": "adormit",
+    "pais": "Estats Units",
+    "altura": "3.426 m",
+    "arxiu": "adormit-hood.svg"
+  }
+]

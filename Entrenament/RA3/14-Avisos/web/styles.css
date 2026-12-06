@@ -1,0 +1,113 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f1f5f9;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Safata ---------- */
+.safata {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  margin: 0 auto;
+  max-width: 560px;
+  padding: 8px 28px 28px;
+}
+
+.safata h1 {
+  color: #1e293b;
+}
+
+/* ---------- Avisos ---------- */
+.avisos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.avis {
+  align-items: center;
+  background: #f8fafc;
+  border-left: 6px solid #64748b;
+  border-radius: 8px;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  padding: 14px 16px;
+}
+
+.avis-info {
+  background: #eff6ff;
+  border-left-color: #2563eb;
+}
+
+.avis-exit {
+  background: #f0fdf4;
+  border-left-color: #16a34a;
+}
+
+.avis-alerta {
+  background: #fffbeb;
+  border-left-color: #d97706;
+}
+
+.text {
+  flex: 1;
+  line-height: 1.5;
+}
+
+.tanca {
+  border-radius: 6px;
+  color: #64748b;
+  font-weight: 700;
+  padding: 4px 10px;
+  user-select: none;
+}
+
+.tanca:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: #1e293b;
+}
+
+/* ---------- Missatge de safata buida ---------- */
+.buit {
+  background: #f0fdf4;
+  border-radius: 8px;
+  color: #166534;
+  font-weight: 600;
+  margin: 16px 0 0;
+  padding: 18px;
+  text-align: center;
+}
+
+/* ---------- Botó per restaurar els avisos ---------- */
+.restaura {
+  background: white;
+  border: 2px solid #475569;
+  border-radius: 999px;
+  color: #334155;
+  cursor: pointer;
+  display: inline-block;
+  font: inherit;
+  font-weight: 600;
+  margin-top: 20px;
+  padding: 8px 18px;
+  user-select: none;
+}
+
+.restaura:hover {
+  background: #e2e8f0;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

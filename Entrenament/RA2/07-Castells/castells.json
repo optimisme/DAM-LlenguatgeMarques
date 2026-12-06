@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Castell de Bran",
+    "emplacament": "muntanya",
+    "pais": "Romania",
+    "epoca": "Segle XIV",
+    "arxiu": "muntanya-bran.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Dunnottar",
+    "emplacament": "costa",
+    "pais": "Escòcia",
+    "epoca": "Segle XIV",
+    "arxiu": "costa-dunnottar.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Kronborg",
+    "emplacament": "costa",
+    "pais": "Dinamarca",
+    "epoca": "Segle XV",
+    "arxiu": "costa-kronborg.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Neuschwanstein",
+    "emplacament": "muntanya",
+    "pais": "Alemanya",
+    "epoca": "Segle XIX",
+    "arxiu": "muntanya-neuschwanstein.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Castell de Foix",
+    "emplacament": "muntanya",
+    "pais": "França",
+    "epoca": "Segle XI",
+    "arxiu": "muntanya-foix.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Castell de Peníscola",
+    "emplacament": "costa",
+    "pais": "Espanya",
+    "epoca": "Segle XIV",
+    "arxiu": "costa-peniscola.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Hohenzollern",
+    "emplacament": "muntanya",
+    "pais": "Alemanya",
+    "epoca": "Segle XIX",
+    "arxiu": "muntanya-hohenzollern.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Miramare",
+    "emplacament": "costa",
+    "pais": "Itàlia",
+    "epoca": "Segle XIX",
+    "arxiu": "costa-miramare.svg"
+  }
+]

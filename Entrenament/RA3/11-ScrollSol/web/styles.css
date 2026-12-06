@@ -1,0 +1,90 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: transparent;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Cel ---------- */
+.cel {
+  background: #87ceeb;
+  inset: 0;
+  position: fixed;
+  z-index: -1;
+}
+
+/* ---------- Barra de progrés ---------- */
+.progres {
+  background: #dc2626;
+  height: 8px;
+  left: 0;
+  position: fixed;
+  top: 0;
+  transform-origin: left;
+  width: 100%;
+  z-index: 10;
+}
+
+/* ---------- Sol ---------- */
+.sol {
+  font-size: 72px;
+  left: 5%;
+  line-height: 1;
+  position: fixed;
+  top: 60%;
+  z-index: 5;
+}
+
+/* ---------- Moments del dia ---------- */
+main {
+  margin: 0 auto;
+  max-width: 1000px;
+}
+
+.moment {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  margin: 0 0 40px auto;
+  max-width: 560px;
+  min-height: 90vh;
+  padding: 24px 28px;
+}
+
+.moment h2 {
+  color: #92400e;
+  margin-top: 0;
+}
+
+.moment p {
+  line-height: 1.7;
+}
+
+/* ---------- Avís ---------- */
+.avis {
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  border-radius: 10px;
+  bottom: 16px;
+  color: #78350f;
+  font-weight: 600;
+  left: 50%;
+  margin: 0;
+  max-width: 90%;
+  padding: 12px 18px;
+  position: fixed;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

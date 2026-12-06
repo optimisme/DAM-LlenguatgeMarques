@@ -1,0 +1,103 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #fffbeb;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Capçalera ---------- */
+.capcalera {
+  align-items: center;
+  background: #fef3c7;
+  box-shadow: 0 2px 8px rgba(69, 26, 3, 0.2);
+  color: #451a03;
+  display: flex;
+  gap: 16px;
+  height: 120px;
+  left: 0;
+  padding: 0 24px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 36px;
+  line-height: 1;
+}
+
+.nom {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+/* ---------- Contingut ---------- */
+main {
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 150px 20px 80px;
+}
+
+main h1 {
+  color: #92400e;
+}
+
+section {
+  min-height: 70vh;
+}
+
+section h2 {
+  border-bottom: 3px solid #fcd34d;
+  color: #78350f;
+  padding-bottom: 6px;
+}
+
+section p,
+section li {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* ---------- Botó "Dalt" ---------- */
+.amunt {
+  background: #92400e;
+  border-radius: 999px;
+  bottom: 24px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  color: white;
+  font-weight: 700;
+  padding: 10px 18px;
+  position: fixed;
+  right: 24px;
+  text-decoration: none;
+  z-index: 10;
+}
+
+/* ---------- Avís ---------- */
+.avis {
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  border-radius: 10px;
+  bottom: 16px;
+  color: #78350f;
+  font-weight: 600;
+  left: 16px;
+  margin: 0;
+  max-width: 320px;
+  padding: 12px 18px;
+  position: fixed;
+  z-index: 20;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

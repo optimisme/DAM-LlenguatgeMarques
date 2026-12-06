@@ -1,0 +1,136 @@
+/* ---------- General ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8fafc;
+  color: #2b2b2b;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ---------- Portada ---------- */
+.portada {
+  height: 100vh;
+  overflow: clip;
+  position: relative;
+}
+
+.capa {
+  position: absolute;
+}
+
+.cel {
+  background-color: #7dd3fc;
+  background-image: url("assets/cel.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  inset: 0;
+}
+
+.sol {
+  left: 60%;
+  top: 15%;
+}
+
+.sol img {
+  display: block;
+  height: 96px;
+  width: 96px;
+}
+
+.lluny {
+  background-image: url("assets/lluny.svg");
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  bottom: 0;
+  height: 60%;
+  left: 0;
+  width: 100%;
+}
+
+.prop {
+  background-image: url("assets/prop.svg");
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  bottom: 0;
+  height: 38%;
+  left: 0;
+  width: 100%;
+}
+
+.portada h1 {
+  color: white;
+  font-size: 3.2rem;
+  left: 0;
+  margin: 0;
+  position: absolute;
+  text-shadow: 0 3px 12px rgba(15, 23, 42, 0.6);
+  top: 32%;
+  width: 100%;
+  z-index: 10;
+}
+
+/* ---------- Galeria ---------- */
+.galeria {
+  padding: 40vh 16px;
+}
+
+.foto {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.2);
+  margin: 0 auto 50vh;
+  max-width: 520px;
+  padding: 14px;
+}
+
+.foto:last-child {
+  margin-bottom: 0;
+}
+
+.imatge {
+  display: block;
+}
+
+.imatge img {
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.foto figcaption {
+  color: #334155;
+  line-height: 1.6;
+  padding: 12px 6px 4px;
+}
+
+/* ---------- Avís ---------- */
+.avis {
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  border-radius: 10px;
+  bottom: 16px;
+  color: #78350f;
+  font-weight: 600;
+  left: 50%;
+  margin: 0;
+  max-width: 90%;
+  padding: 12px 18px;
+  position: fixed;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+/* ---------- Afegeix aquí el teu CSS ---------- */

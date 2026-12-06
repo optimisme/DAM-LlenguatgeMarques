@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="cel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="aigua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#cel)"/>
+  <path d="M0 190 L90 110 L180 170 L290 80 L400 175 L500 120 L640 190 Z" fill="#64748b"/>
+  <path d="M290 80 L262 112 L288 104 L305 118 L322 102 Z" fill="#ffffff"/>
+  <rect y="190" width="640" height="170" fill="url(#aigua)"/>
+  <path d="M0 190 L90 270 L180 210 L290 300 L400 205 L500 260 L640 190 L640 190 Z" fill="#1e3a8a" opacity="0.35"/>
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <line x1="80" y1="300" x2="170" y2="300"/>
+    <line x1="260" y1="325" x2="380" y2="325"/>
+    <line x1="440" y1="290" x2="530" y2="290"/>
+  </g>
+  <path d="M0 360 L0 320 Q80 300 160 340 L200 360 Z" fill="#3f6212"/>
+  <path d="M640 360 L640 330 Q570 310 500 345 L480 360 Z" fill="#3f6212"/>
+</svg>

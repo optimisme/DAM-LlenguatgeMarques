@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "titol": "📚 Catàleg",
+    "opcions": [
+      "Novel·la",
+      "Còmic",
+      "Infantil"
+    ]
+  },
+  {
+    "id": 2,
+    "titol": "🛎️ Serveis",
+    "opcions": [
+      "Préstec",
+      "Sala d'estudi",
+      "Wifi"
+    ]
+  },
+  {
+    "id": 3,
+    "titol": "📅 Agenda",
+    "opcions": [
+      "Club de lectura",
+      "Hora del conte",
+      "Tallers"
+    ]
+  }
+]

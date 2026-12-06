@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Quars",
+    "tipus": "comuna",
+    "color": "Transparent",
+    "duresa": "7",
+    "arxiu": "comuna-quars.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Diamant",
+    "tipus": "preciosa",
+    "color": "Incolor",
+    "duresa": "10",
+    "arxiu": "preciosa-diamant.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Pirita",
+    "tipus": "comuna",
+    "color": "Daurat",
+    "duresa": "6",
+    "arxiu": "comuna-pirita.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Robí",
+    "tipus": "preciosa",
+    "color": "Vermell",
+    "duresa": "9",
+    "arxiu": "preciosa-robi.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Calcita",
+    "tipus": "comuna",
+    "color": "Blanc",
+    "duresa": "3",
+    "arxiu": "comuna-calcita.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Safir",
+    "tipus": "preciosa",
+    "color": "Blau",
+    "duresa": "9",
+    "arxiu": "preciosa-safir.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Mica",
+    "tipus": "comuna",
+    "color": "Platejat",
+    "duresa": "2,5",
+    "arxiu": "comuna-mica.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Maragda",
+    "tipus": "preciosa",
+    "color": "Verd",
+    "duresa": "7,5",
+    "arxiu": "preciosa-maragda.svg"
+  }
+]

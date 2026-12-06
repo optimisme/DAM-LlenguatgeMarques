@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Tiramisú",
+    "tipus": "dolc",
+    "pais": "Itàlia",
+    "ingredient": "Mascarpone i cafè",
+    "arxiu": "dolc-tiramisu.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Paella",
+    "tipus": "salat",
+    "pais": "Espanya",
+    "ingredient": "Arròs i safrà",
+    "arxiu": "salat-paella.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Crema catalana",
+    "tipus": "dolc",
+    "pais": "Catalunya",
+    "ingredient": "Llet, ous i sucre cremat",
+    "arxiu": "dolc-cremacatalana.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Sushi",
+    "tipus": "salat",
+    "pais": "Japó",
+    "ingredient": "Arròs amb vinagre i peix cru",
+    "arxiu": "salat-sushi.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Pizza",
+    "tipus": "salat",
+    "pais": "Itàlia",
+    "ingredient": "Massa de blat, tomàquet i formatge",
+    "arxiu": "salat-pizza.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Baklava",
+    "tipus": "dolc",
+    "pais": "Turquia",
+    "ingredient": "Pasta fil·lo, fruits secs i mel",
+    "arxiu": "dolc-baklava.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Tacos",
+    "tipus": "salat",
+    "pais": "Mèxic",
+    "ingredient": "Truita de blat de moro",
+    "arxiu": "salat-tacos.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Xurros",
+    "tipus": "dolc",
+    "pais": "Espanya",
+    "ingredient": "Massa fregida i sucre",
+    "arxiu": "dolc-xurros.svg"
+  }
+]

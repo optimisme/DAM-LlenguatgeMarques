@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nom": "Shinkansen",
+    "grup": "rapid",
+    "pais": "Japó",
+    "curiositat": "El famós tren bala japonès",
+    "arxiu": "rapid-shinkansen.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Rocket",
+    "grup": "classic",
+    "pais": "Regne Unit",
+    "curiositat": "Una de les primeres locomotores de vapor",
+    "arxiu": "classic-rocket.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Orient Express",
+    "grup": "classic",
+    "pais": "França",
+    "curiositat": "Tren de luxe que creuava Europa",
+    "arxiu": "classic-orient.svg"
+  },
+  {
+    "id": 4,
+    "nom": "TGV",
+    "grup": "rapid",
+    "pais": "França",
+    "curiositat": "Alta velocitat sobre línies pròpies",
+    "arxiu": "rapid-tgv.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Transsiberià",
+    "grup": "classic",
+    "pais": "Rússia",
+    "curiositat": "Un viatge de milers de quilòmetres",
+    "arxiu": "classic-transsiberia.svg"
+  },
+  {
+    "id": 6,
+    "nom": "AVE",
+    "grup": "rapid",
+    "pais": "Espanya",
+    "curiositat": "Connecta Barcelona i Madrid",
+    "arxiu": "rapid-ave.svg"
+  }
+]

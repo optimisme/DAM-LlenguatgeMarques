@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "nom": "Guineu",
+    "arxiu": "assets/guineu.svg",
+    "alimentacio": "omnívor",
+    "activitat": "nocturn",
+    "vida": "10-12 anys"
+  },
+  {
+    "id": 2,
+    "nom": "Conill",
+    "arxiu": "assets/conill.svg",
+    "alimentacio": "herbívor",
+    "activitat": "diürn",
+    "vida": "8-9 anys"
+  },
+  {
+    "id": 3,
+    "nom": "Mussol",
+    "arxiu": "assets/mussol.svg",
+    "alimentacio": "carnívor",
+    "activitat": "nocturn",
+    "vida": "15-20 anys"
+  },
+  {
+    "id": 4,
+    "nom": "Esquirol",
+    "arxiu": "assets/esquirol.svg",
+    "alimentacio": "omnívor",
+    "activitat": "diürn",
+    "vida": "6-7 anys"
+  }
+]

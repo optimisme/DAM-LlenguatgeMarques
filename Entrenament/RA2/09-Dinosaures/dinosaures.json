@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nom": "Triceratops",
+    "dieta": "herbívor",
+    "periode": "Cretaci",
+    "longitud": "9 metres",
+    "descripcio": "Portava tres banyes.",
+    "lloc": "EUA",
+    "arxiu": "herbivor-triceratops.svg"
+  },
+  {
+    "id": 2,
+    "nom": "Stegosaure",
+    "dieta": "herbívor",
+    "periode": "Juràssic",
+    "longitud": "9 metres",
+    "descripcio": "Tenia plaques a l'esquena i quatre punxes a la cua per defensar-se dels grans depredadors del Juràssic.",
+    "lloc": "EUA",
+    "arxiu": "herbivor-stegosaure.svg"
+  },
+  {
+    "id": 3,
+    "nom": "Diplodocus",
+    "dieta": "herbívor",
+    "periode": "Juràssic",
+    "longitud": "25 metres",
+    "descripcio": "Tenia un coll i una cua llarguíssims.",
+    "lloc": "EUA",
+    "arxiu": "herbivor-diplodocus.svg"
+  },
+  {
+    "id": 4,
+    "nom": "Anquilosaure",
+    "dieta": "herbívor",
+    "periode": "Cretaci",
+    "longitud": "7 metres",
+    "descripcio": "Anava cobert d'una armadura d'ossos i acabava la cua amb una maça.",
+    "lloc": "Canadà",
+    "arxiu": "herbivor-anquilosaure.svg"
+  },
+  {
+    "id": 5,
+    "nom": "Tiranosaure",
+    "dieta": "carnívor",
+    "periode": "Cretaci",
+    "longitud": "12 metres",
+    "descripcio": "Tenia unes dents enormes i una mossegada potentíssima, la més forta de tots els dinosaures.",
+    "lloc": "EUA",
+    "arxiu": "carnivor-tiranosaure.svg"
+  },
+  {
+    "id": 6,
+    "nom": "Velociraptor",
+    "dieta": "carnívor",
+    "periode": "Cretaci",
+    "longitud": "2 metres",
+    "descripcio": "Petit, ràpid i àgil.",
+    "lloc": "Mongòlia",
+    "arxiu": "carnivor-velociraptor.svg"
+  },
+  {
+    "id": 7,
+    "nom": "Allosaure",
+    "dieta": "carnívor",
+    "periode": "Juràssic",
+    "longitud": "9 metres",
+    "descripcio": "Caçava en grup les grans preses del seu temps.",
+    "lloc": "Portugal",
+    "arxiu": "carnivor-allosaure.svg"
+  },
+  {
+    "id": 8,
+    "nom": "Espinosaure",
+    "dieta": "carnívor",
+    "periode": "Cretaci",
+    "longitud": "15 metres",
+    "descripcio": "Tenia una gran vela a l'esquena i vivia a prop de l'aigua.",
+    "lloc": "Marroc",
+    "arxiu": "carnivor-espinosaure.svg"
+  }
+]

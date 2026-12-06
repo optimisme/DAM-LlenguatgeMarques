@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="cel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#cel)"/>
+  <circle cx="540" cy="70" r="28" fill="#fde047"/>
+  <path d="M0 360 L0 250 L120 170 L220 260 L260 360 Z" fill="#94a3b8"/>
+  <path d="M120 360 L330 40 L560 360 Z" fill="#64748b"/>
+  <path d="M330 40 L330 360 L560 360 Z" fill="#475569"/>
+  <path d="M330 40 L278 118 L305 108 L330 135 L355 105 L384 120 Z" fill="#ffffff"/>
+  <path d="M440 360 L540 220 L640 330 L640 360 Z" fill="#94a3b8"/>
+  <rect y="320" width="640" height="40" fill="#e2e8f0"/>
+</svg>
