@@ -431,7 +431,7 @@ const CHAL_DATA = [
         ]
     },
     {
-        id: 'transicio', title: 'Botó amb transició', level: 2, height: 90,
+        id: 'transicio', title: 'Botó amb transició', level: 2, height: 90, interactive: true,
         statement: 'Quan el ratolí passa per sobre del botó (:hover), el fons ha de passar a #1e40af i el botó ha de pujar 2px (transform: translateY(-2px)). Aquest canvi ha de ser suau, d’una durada de 0.3s. En repòs el botó es veu com ara.',
         html: '<button class="boto" type="button">Envia</button>',
         baseCss: '.boto {\n  padding: 10px 24px;\n  font: 600 14px system-ui, sans-serif;\n  color: #fff;\n  background: #2563eb;\n  border: none;\n  border-radius: 6px;\n  cursor: pointer;\n}\n',
@@ -445,7 +445,7 @@ const CHAL_DATA = [
         ]
     },
     {
-        id: 'interruptor', title: 'Interruptor amb checkbox', level: 2, height: 130,
+        id: 'interruptor', title: 'Interruptor amb checkbox', level: 2, height: 130, interactive: true,
         statement: 'Cada interruptor és un checkbox amagat amb una pista i un cercle. Quan el checkbox està marcat, la pista ha de tenir el fons #22c55e i el cercle s’ha de desplaçar fins a 22px de l’esquerra de la pista. Sense marcar, no ha de canviar res. El primer interruptor ja està marcat.',
         html: '<label class="interruptor">\n  <input type="checkbox" checked>\n  <span class="pista"></span>\n  Wi-Fi\n</label>\n<label class="interruptor">\n  <input type="checkbox">\n  <span class="pista"></span>\n  Bluetooth\n</label>',
         baseCss: '.interruptor {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin-bottom: 12px;\n  font-weight: 600;\n}\n.interruptor input {\n  display: none;\n}\n.pista {\n  position: relative;\n  width: 44px;\n  height: 24px;\n  background: #cbd5e1;\n  border-radius: 999px;\n}\n.pista::after {\n  content: "";\n  position: absolute;\n  top: 2px;\n  left: 2px;\n  width: 20px;\n  height: 20px;\n  background: #fff;\n  border-radius: 50%;\n}\n',
@@ -506,13 +506,13 @@ const CHAL_DATA = [
         ]
     },
     {
-        id: 'targeta-reactiva', title: 'Targeta que reacciona', level: 3, height: 200,
-        statement: 'Cada targeta conté un checkbox amagat. Quan la targeta conté un checkbox marcat, la seva vora ha de ser de color #2563eb, el fons #eff6ff i el títol de color #1d4ed8. La targeta sense marcar no canvia. La primera ja està marcada.',
-        html: '<label class="targeta">\n  <input type="checkbox" checked>\n  <span class="titol">Pla bàsic</span>\n  <span>5 GB d’emmagatzematge</span>\n</label>\n<label class="targeta">\n  <input type="checkbox">\n  <span class="titol">Pla pro</span>\n  <span>100 GB d’emmagatzematge</span>\n</label>',
+        id: 'targeta-reactiva', title: 'Targeta que reacciona', level: 3, height: 200, interactive: true,
+        statement: 'Les dues targetes són opcions excloents: cada una conté un radio amagat del mateix grup, de manera que només n’hi pot haver una de triada. Quan la targeta conté el radio marcat, la seva vora ha de ser de color #2563eb, el fons #eff6ff i el títol de color #1d4ed8. La targeta sense marcar no canvia. La primera ja està marcada; fes clic a l’altra per comprovar que el canvi passa d’una a l’altra.',
+        html: '<label class="targeta">\n  <input type="radio" name="pla" checked>\n  <span class="titol">Pla bàsic</span>\n  <span>5 GB d’emmagatzematge</span>\n</label>\n<label class="targeta">\n  <input type="radio" name="pla">\n  <span class="titol">Pla pro</span>\n  <span>100 GB d’emmagatzematge</span>\n</label>',
         baseCss: '.targeta {\n  display: block;\n  box-sizing: border-box;\n  width: 240px;\n  margin-bottom: 12px;\n  padding: 14px 16px;\n  background: #fff;\n  border: 2px solid #cbd5e1;\n  border-radius: 10px;\n  cursor: pointer;\n}\n.targeta input { display: none; }\n.titol {\n  display: block;\n  font-weight: 700;\n  color: #17263c;\n}\n',
         starterCss: '/* Escriu aquí les teves regles */\n',
         solutionCss: '.targeta:has(:checked) { border-color: #2563eb; background: #eff6ff; }\n.targeta:has(:checked) .titol { color: #1d4ed8; }',
-        hints: ['Aquí l’element que canvia (la targeta) és el pare de l’element que té l’estat (el checkbox). Els selectors de germans no poden mirar cap amunt.', 'El selector :has() tria un element segons el que conté. Combinat amb :checked, permet seleccionar la targeta que conté un checkbox marcat. Per canviar el títol, afegeix-lo després com a descendent.', 'Fes servir .targeta:has(:checked) amb border-color i background, i .targeta:has(:checked) .titol amb color.'],
+        hints: ['Aquí l’element que canvia (la targeta) és el pare de l’element que té l’estat (el radio). Els selectors de germans no poden mirar cap amunt.', 'El selector :has() tria un element segons el que conté. Combinat amb :checked, permet seleccionar la targeta que conté un radio marcat. Per canviar el títol, afegeix-lo després com a descendent.', 'Fes servir .targeta:has(:checked) amb border-color i background, i .targeta:has(:checked) .titol amb color.'],
         checks: [
             { type: 'style', selector: '.targeta', props: CHAL_FOUR('border-{}-color'), label: 'La targeta marcada té la vora blava #2563eb i l’altra no canvia' },
             { type: 'style', selector: '.targeta', props: ['background-color'], label: 'La targeta marcada té el fons #eff6ff i l’altra continua blanca' },
@@ -842,7 +842,7 @@ function chalRunCheck(check, studentDoc, targetDoc) {
 /* ---------- Document template ---------- */
 function chalBuildDocument(challenge, css, token, isTarget) {
     const safeCss = String(css).replace(/<\/style/gi, '<\\/style');
-    const lock = isTarget ? '<style>html,body{user-select:none;-webkit-user-select:none;pointer-events:none;cursor:default}</style>' : '';
+    const lock = isTarget && !challenge.interactive ? '<style>html,body{user-select:none;-webkit-user-select:none;pointer-events:none;cursor:default}</style>' : '';
     return `<!doctype html><html lang="ca"><head><meta charset="utf-8"><style>html,body{margin:0}body{padding:12px;font-family:system-ui,sans-serif;font-size:14px;color:#17263c}</style><style>${challenge.baseCss}</style><style>${safeCss}</style>${lock}</head><body data-chal-token="${token}">${challenge.html}</body></html>`;
 }
 
@@ -986,9 +986,10 @@ function setupChallenges() {
     function fillChallenge() {
         const challenge = current;
         const index = CHAL_DATA.indexOf(challenge);
-        const targetFrame = makeFrame('Resultat objectiu', challenge.height, true);
+        // Interactive challenges (hover, checkbox...) keep the target usable so its behaviour can be tried.
+        const targetFrame = makeFrame('Resultat objectiu', challenge.height, !challenge.interactive);
         const studentFrame = makeFrame('El teu resultat', challenge.height, false);
-        const targetLabel = el('h3', 'pane-label', 'Objectiu');
+        const targetLabel = el('h3', 'pane-label', challenge.interactive ? 'Objectiu · hi pots interactuar' : 'Objectiu');
         const studentLabel = el('h3', 'pane-label chal-label-second', 'El teu resultat');
         pane.replaceChildren(targetLabel, targetFrame, studentLabel, studentFrame);
         viewportObserver?.disconnect();
@@ -1157,12 +1158,14 @@ function setupChallenges() {
             ui.feedback.replaceChildren(el('p', 'chal-fail', 'No s’ha pogut comprovar el resultat. Torna-ho a provar.'));
             return;
         }
-        // A challenge with `widths` is checked in off-screen frames of those exact widths (first one by default).
-        const widthOf = check => check.width ?? challenge.widths?.[0];
-        const sized = await chalSizedDocs(challenge, studentCss, [...new Set(challenge.checks.map(widthOf).filter(Boolean))]);
+        // Checks run on fresh off-screen documents: clicks made in the previews never change the verdict.
+        // The width is the one a check or the challenge asks for, or else that of the visible preview.
+        const previewWidth = Math.round(ui.studentFrame.clientWidth) || 420;
+        const widthOf = check => check.width ?? challenge.widths?.[0] ?? previewWidth;
+        const sized = await chalSizedDocs(challenge, studentCss, [...new Set(challenge.checks.map(widthOf))]);
         if (run !== checkRun || challenge !== current) { sized.dispose(); return; }
         const results = challenge.checks.map(check => {
-            const pair = widthOf(check) ? sized.get(widthOf(check)) : { student: studentDoc, target: targetDoc };
+            const pair = sized.get(widthOf(check));
             return { label: check.label, pass: Boolean(pair?.student && pair?.target) && chalRunCheck(check, pair.student, pair.target) };
         });
         sized.dispose();
